@@ -4,11 +4,11 @@ title: "LITE — Lumentum"
 tags: []
 related: ["[[semidoped-2026-11-02-daily-update-november-2nd-2026]]", "[[irrationalanalysis-2026-11-03-marvellous-value-destruction]]", "[[irrationalanalysis-2026-09-06-hot-chips-2026-irrational-recap]]", "[[semianalysis-2024-03-25-nvl72-infiniband-800g-16t-optical]]", "[[citrini-2024-07-03-interconnects-101]]", "[[semianalysis-2024-09-04-multi-datacenter-openai-google]]", "[[irrationalanalysis-2025-04-12-co-packaged-optics-guide]]", "[[irrationalanalysis-2025-08-22-tower-semi-fabrinet-nvidia-1-6t]]", "[[irrationalanalysis-2025-11-07-practical-optical-comms]]", "[[irrationalanalysis-2025-12-21-2026-irrational-ideas]]", "[[semianalysis-2026-01-01-cpo-book-scaling-interconnect]]", "[[irrationalanalysis-2026-01-24-practical-datacom-lasers]]", "[[irrationalanalysis-2026-01-31-january-is-finally-over]]", "[[irrationalanalysis-2026-02-06-earnings-roundup-lite-cohr-sitm-qcom]]", "[[irrationalanalysis-2026-02-19-isscc-2026-irrational-recap]]", "[[irrationalanalysis-2026-03-05-march-ms-tmt-madness]]", "[[irrationalanalysis-2026-03-06-hilarious-short-squeeze]]", "[[citrini-2026-03-12-let-there-be-light]]", "[[irrationalanalysis-2026-03-27-ofc-2026-irrational-recap]]", "[[globalsemiresearch-2026-04-18-axt-indium-phosphide-optical-interconnect]]", "[[irrationalanalysis-2026-04-24-intel-cheap-price-book]]", "[[semidoped-2026-04-24-googles-networking-innovations]]", "[[irrationalanalysis-2026-04-30-market-memo-semis]]", "[[irrationalanalysis-2026-05-08-earnings-roundup-semis-optics]]", "[[irrationalanalysis-2026-05-17-high-voltage-low-competence]]", "[[globalsemiresearch-2026-06-10-cpo-not-delayed-semianalysis-wrong]]", "[[irrationalanalysis-2026-07-01-q2-consolidated-holdings]]", "[[irrationalanalysis-2026-08-01-market-memo-a-tale-of-two-heroes]]", "[[irrationalanalysis-2026-08-05-orange-man-transceiver-ban]]", "[[irrationalanalysis-2026-08-09-cbrs-wolf-navitas-hbf]]", "[[irrationalanalysis-2026-08-12-lumentum-q4-fy26-earnings]]", "[[irrationalanalysis-2026-08-14-coherent-q4-fy26-earnings]]", "[[irrationalanalysis-2026-09-21-emergency-coherent-cerebras-roast]]", "[[semidoped-2026-09-21-daily-update]]", "[[irrationalanalysis-2026-10-19-ocp-global-summit-2026]]"]
 created: 2024-03-25
-updated: 2026-11-07
+updated: 2026-12-01
 ticker: LITE
 current_stance: long
 conviction: medium
-last_review: 2026-11-07
+last_review: 2026-12-01
 ---
 ## Call log
 | date | publication | stance | px@call | thesis |
@@ -94,3 +94,7 @@ No px@call values are recorded across any entry, so quantitative P&L tracking is
 | 2026-11-02 | [[semidoped]] | NEUTRAL | 684.40 | Target of Marvell's $115B all-stock bid (4.5 MRVL/sh ≈ $1,132, +24% to Oct-28 close; holders get ~33% of combined co). Separately: 2nd NPO/CPO scale-up design win backed by >$5B purchase commitments. |
 
 **Outcome tracking (2026-11-07):** 2 call(s) opened at/near spot in the Black-November tape (px@call = post-date close). Longs logged Nov-2→4 are already underwater on the −5.5% Nov-5 Nasdaq day; the structural supply-chain theses (memory→2030, MLCC/substrate/laminate shortage, packaging capex) are intact — entry level, not thesis, is the risk.
+
+## 2026-12-01 run update
+
+**Outcome tracking (2026-12-01):** **Resolution:** IA's Oct-30 'Dead Inside' **LONG LITE $840.70 → $514.63 = −38.8% LOSS ✗** — the UHP-laser-supply-moat long gutted as Lumentum stayed pinned to the Marvell deal (4.5 MRVL/sh) through MRVL's own −18% slide. IA's standing view (Nov-30): won't short LITE ('sentimental reasons'; pointless while pinned to MRVL). His newer Nov-3 LITE long ($680.16) crosses 30d ~Dec-3 (next run).

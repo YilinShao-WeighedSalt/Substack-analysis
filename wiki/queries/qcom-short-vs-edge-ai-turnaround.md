@@ -4,7 +4,7 @@ title: "Open contradiction: Qualcomm — persistent short vs. edge-AI turnaround
 tags: [qualcomm, contradiction, edge-ai, hbc]
 related: ["[[semidoped-2026-09-08-daily-update-september-8th]]", "[[QCOM]]", "[[irrationalanalysis]]", "[[semidoped]]", "[[semidoped-2026-06-29-qualcomm-hbc-memory-alphawave]]"]
 created: 2026-07-01
-updated: 2026-09-17
+updated: 2026-12-01
 ---
 
 # QCOM: persistent short vs. edge-AI turnaround
@@ -29,3 +29,6 @@ Semi Doped's Sep-8 daily logs the strongest constructive datapoint yet: **Qualco
 
 ## Update 2026-09-17 — the split sharpens
 This scan hit **both sides in the same window**, and the contradiction is now explicit. **Bear side ([[irrationalanalysis]], SHORT $184.84, Sep-14):** Apple's C2 modem landed **mmWave ahead of schedule**, so Qualcomm's planned 20% iPhone share was cut to low-single-digit and the **QTL cliff (Apr-2027)** has no offset; IA reads the QCOM/Amazon deal as low-margin backend + Alphawave SerDes filler, timed to distract, at "much lower margins than the Apple modem revenue it's replacing." **Constructive side ([[semidoped]], LONG $176.88, Sep-11):** the Amazon multi-gen custom-AI-chip deal (up to $4B QCOM warrants) is the first hyperscaler anchor beyond Humain. **Scoreboard:** QCOM sits **$184.84** — SD's Sep-11 long is **+4.5%** and IA's fresh short is fresh; the market is still rewarding the optionality read, but the Apple mmWave surprise is the strongest datapoint yet for the bear's core thesis. Resolution watch: April-2027 QTL reset and whether the Amazon/edge revenue actually replaces the modem/licensing loss at margin.
+
+## 2026-12-01 update
+**IA reiterates the SHORT (Nov-30), now in the long/short book @ $179.27.** Rationale sharpened: ByteDance backend design wins 'either dead or will be dead soon because of politics,' and the datacenter **CPU program is 'a shitshow'** per multiple sources. Still unresolved — QCOM has round-tripped IA's past shorts both ways.

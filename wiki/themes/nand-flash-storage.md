@@ -4,7 +4,7 @@ title: "NAND Flash & Storage"
 tags: []
 related: []
 created: 2024-07-01
-updated: 2026-11-28
+updated: 2026-12-01
 status: maturing
 first_seen: 2024-07-01
 ---
@@ -75,3 +75,6 @@ Two-sided NAND signals. **Kioxia halted further NAND price hikes** to protect de
 ### 2026-11-28 update (Nov 25-27 scan)
 - **2026-11-25 — Samsung and SK hynix license YMTC's Xtacking wafer-bonding** (Nikkei). Xtacking builds the NAND array and its control circuits on separate wafers, then bonds them — the direction for high-layer NAND. The Koreans reportedly signed 'to avoid legal disputes'; YMTC (US Entity List) has filed >12,000 patents and its portfolio is now hard to design around. SK hynix is the new name (Samsung's hybrid-bonding deal was reported early 2025). The top-two memory makers licensing from a Chinese rival shows how fast 3D-NAND IP has shifted.
 - **2026-11-26 — SSD-as-GPU-memory (Kioxia + Nvidia).** A GB200 NVL72 rack used Nvidia's SCADA software to treat 144 Kioxia SSDs (~1.1PB flash) as an extension of GPU memory, reading 512-byte chunks (single vectors for vector/graph DBs). The pitch: HBM is scarce, so an agent's lookup knowledge can live on flash if the GPU reaches it directly. Kioxia's GP2 (PCIe 6.0, XL-FLASH) is rated >18M random reads/s at 512B. A constant search to optimize away from HBM (strong since DeepSeek).
+
+## 2026-12-01 update
+**NAND: IA short vs US-fab expansion (Nov-30).** IA goes **SHORT [[SNDK]]** as the NAND leg of a long-MU/short-SNDK pair — 'many reasons bearish NAND flash (or at least neutral), cautiously bullish DRAM' — reversing his own Oct-2025 bullish SNDK pivot. Supply-side: **Solidigm (SK hynix) plans its first US NAND fab at Wolfspeed's Marcy, NY site** — capacity expansion into a weaker NAND market than DRAM.

@@ -4,7 +4,7 @@ title: "AI Infrastructure & Hyperscaler Capex"
 tags: []
 related: []
 created: 2024-01-27
-updated: 2026-11-19
+updated: 2026-12-01
 status: maturing
 first_seen: 2024-01-27
 ---
@@ -170,3 +170,6 @@ SemiAnalysis's parcel-by-parcel audit rebuts the viral "moratoriums are killing 
 
 ## 2026-11-19 — the forecasters blink, even as Nvidia beats
 **SemiAnalysis cut its AI-accelerator spend forecast to $758B for 2028 (−28%) and $923B for 2030 (−40%)**, with **Nvidia taking most of the cut** (greater exposure to smaller neoclouds). **Sam Altman** (Semafor) explained the inflation: several chip startups each **book the same foundry capacity** assuming they'll win most OpenAI/Anthropic orders — **supplier double-counting against the same few buyers**. Nvidia itself is pulling back the **"open checkbook"**: interim CEO Kress calls neocloud support **"disciplined and selective,"** and Huang had already told neocloud CEOs to secure upfront customer payments (UBS: a pullback could pull **$50B+** from the market; QTS cut a debt sale ~60%). Yet **Nvidia's FQ3 beat+raise** (FY28 growth *raised* to 75%, $390B commitments) says the biggest buyer disagrees with the cut — the central 2027-28 tension. Financing stress markers: **SpaceX ~$4B bonds** (first slice of ~$40B Nvidia financing via Goldman/Apollo), **AWS sells 75% of 13 DC shells to Blackstone** ($5B leaseback), and lenders adding **export-default clauses** (Bridge Data Centres' $6.6B loan). IA ("Guillotines and Gigawatts") warns the **political/backlash front** (post-midterm anti-AI alliance) is the mispriced risk, not the usual financial red flags — and has fully de-risked.
+
+## 2026-12-01 update
+**Training-oversupply bear turn (IA, Nov-30).** IA's clearest capex-bear statement yet: he's 'very concerned about **training-induced oversupply**' — a large share of training compute is 'economically unproductive, VC-backed, circular-financed' neolab/neocloud capacity that **inference demand cannot absorb**. He reads Anthropic's choice *not* to shift 5-10% of training→inference (which would have juiced its IPO) as evidence real inference demand / 'fake' inference GMs can't support it; 'OpenAI is in financial distress,' and the ~20+ neolabs below it are unjustified. A direct counterweight to SA's cyber-ARR + Trainium-demand bull reads this run.

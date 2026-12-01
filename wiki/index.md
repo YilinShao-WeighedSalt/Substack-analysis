@@ -2,7 +2,7 @@
 type: overview
 title: "Wiki Index"
 created: 2026-06-17
-updated: 2026-11-25
+updated: 2026-12-01
 ---
 
 # Wiki Index
@@ -13,12 +13,14 @@ updated: 2026-11-25
 - [[005930.KS]] — 005930.KS — Samsung Electronics
 - [[009150.KS]] — 009150.KS — Samsung Electro-Mechanics
 - [[2317.TW]] — 2317.TW — Foxconn / Hon Hai
+- [[2376.TW]] — 2376.TW — Gigabyte Technology (AI-server ODM; export/diversion overhang)
 - [[2382.TW]] — 2382.TW — Quanta Computer
 - [[2454.TW]] — 2454.TW — MediaTek
 - [[300750.SZ]] — 300750.SZ — CATL (Contemporary Amperex; DC green-power/storage pivot)
 - [[268A.T]] — 268A.T — Rigaku
 - [[285A.T]] — 285A.T — Kioxia
 - [[3661.TW]] — 3661.TW — Alchip Technologies
+- [[4062.T]] — 4062.T — Ibiden (IC package substrates; >50% high-end share, ¥2T buildout)
 - [[4183.T]] — 4183.T — Mitsui Chemicals (EUV-photoresist via JSR buy)
 - [[5801.T]] — 5801.T — Furukawa Electric
 - [[6506.T]] — 6506.T — Yaskawa Electric
@@ -104,6 +106,7 @@ updated: 2026-11-25
 - [[LSCC]] — Lattice Semiconductor
 - [[LUMN]] — Lumen Technologies
 - [[MBLY]] — Mobileye Global
+- [[MCHP]] — Microchip Technology (PMC Solutions PCIe-switch carve-out)
 - [[META]] — Meta Platforms
 - [[MP]] — MP Materials
 - [[MPWR]] — Monolithic Power Systems
@@ -206,8 +209,10 @@ updated: 2026-11-25
 - [[serdes-high-speed-connectivity]] — SerDes & High-Speed Connectivity
 - [[silicon-photonics-interconnects]] — Silicon Photonics & Optical Interconnects
 - [[modular-datacenter-construction]] — factory-built 'LEGO' datacenters; labor shortage + speed=revenue
+- [[ai-cybersecurity]] — AI labs sell the vaccine for the disease they create ($50B+ cyber ARR 2027)
 
 ## Queries
+- [[ia-training-oversupply-vs-sa-incremental-demand]] — AI demand: IA's training-oversupply bear vs SA's $50B-cyber-ARR/Trainium incremental-demand bull
 - [[nvda-post-jensen-structural-bear-vs-roadmap-intact]] — NVDA after Jensen: SemiAnalysis structural bear vs Semi Doped roadmap-intact NEUTRAL
 
 - [[marvell-lumentum-deal]] — Marvell's bid for Lumentum: vertical-integration logic vs. standalone-moat value (IA opposes)
@@ -230,6 +235,9 @@ updated: 2026-11-25
 - [[semidoped]] — Semi Doped
 
 ## Sources
+- [[irrationalanalysis-2026-11-30-tomorrowx-irrational-recap-smtc-earnings]] — IA opens a long/short book (±$500K): LONG SMTC/AAOI/AEHR/MU/005930, SHORT SNDK/QCOM/MRVL/COHR/AMD, NEUT CBRS/INTC; on-PCB-CTLE-beats-retimers; training-oversupply bear
+- [[semianalysis-2026-11-30-cybersecurity-monday-covid-moment]] — SA thematic: AI labs 'sell the vaccine for the disease' → $50B+ cyber-defense ARR 2027; CVEs 4×, RSA-break rumor, ZDR exposed (no priced ticker)
+- [[semidoped-2026-11-30-daily-update-november-30th-2026]] — SD: Amazon external Trainium-by-the-rack (LONG AMZN); SK hynix US DRAM fab/35%-credit (LONG 000660); Microchip→PMC PCIe-switch carve-out (LONG MCHP); Ibiden ¥2T substrates (LONG 4062.T); MediaTek NT$45B loan (LONG 2454); Gigabyte export overhang (NEUT 2376.TW)
 - [[semianalysis-2026-11-27-trainium3-inference-microarchitecture]] — SA: Trainium3 best perf/$ on AgentX ex-Vera-Rubin (2.28× GB300, 73.5% vs 53% margin); DGE/MXFP4 microarch; SOTA profiler; 4-Hi 'Short King' → LONG AMZN
 - [[semidoped-2026-11-27-daily-update-november-27th-2026]] — SD: ASE no-cancellations/doubling to $8B 2027 (LONG ASX); Google HBM5 base die via MediaTek (LONG 2454); Tesla AI5 slips to 2028 (NEUT TSLA); TrendForce DRAM declines Q1-28; Dutch fight MATCH Act (NEUT ASML); TDK TMR 2× (LONG 6762)
 - [[semidoped-2026-11-26-daily-update-november-26th-2026]] — SD: Nvidia halts SE-Asia server shipments + S&P AA CreditWatch (NEUT NVDA); Trainium3 2.28× GB300 (LONG AMZN); Kioxia SSD-as-GPU-memory (LONG 285A.T); Section 301 spares memory; SK 3D DRAM ~2031

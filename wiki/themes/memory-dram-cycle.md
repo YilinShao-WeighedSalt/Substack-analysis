@@ -4,7 +4,7 @@ title: "DRAM & Memory Cycle"
 tags: []
 related: ["[[semidoped-2026-10-19-daily-update]]"]
 created: 2024-03-16
-updated: 2026-11-28
+updated: 2026-12-01
 status: maturing
 first_seen: 2024-03-16
 ---
@@ -131,3 +131,6 @@ The run's central tension: **is this the top?** On the bull side, **Micron's Meh
 - **2026-11-27 — TrendForce dates the top.** Base case: conventional DRAM price increases narrow through 2027, flatten in 2H, then turn to **declines across all product types from Q1 2028**; bear case starts Q4 2027. Demand-side drivers: Chinese cloud cut server-DRAM orders early this quarter, phones/PCs can't absorb more increases, buyers wary of midterms + Nvidia neocloud financing + new compute limits; supply grows through 2028 on new capacity/processes. But **today's shortage is still severe** — WSJ reports procurement 'war rooms' and some chip prices up 10x in a year. BofA: DRAM op margins (now >80%) would still be 50-60% in 2028 even if prices fell 40-50%, thanks to HBM + LTAs — this cycle is structurally more profitable than past downturns.
 - **2026-11-25 — the squeeze reaches consumers.** HP FQ4 PC units -29% (margin 3%), Ambarella guided down ~35% ($115M->$70-75M) blaming the memory spike, Xiaomi cut its 2027 phone target to ~90M from ~120M (Samsung/Apple/Oppo/Vivo trimming). AI servers take the memory; consumer/edge devices pay in lost units.
 - **2026-11-26 — SK hynix dates 3D DRAM:** mass production ~2031, first product 100 stacked layers (~75 needed to match today's 10nm-class density); 200-300 layers need dedicated tools; studying an IGZO channel; long term borrows NAND stacking + hybrid bonding past 1,000 layers.
+
+## 2026-12-01 update
+**Take-or-pay LTAs + US fabs + the 1x-P/B debate (IA + SD, Nov-30).** The central bull/bear question is whether **take-or-pay LTAs** (Micron now brands them 'SCAs') **hold in a downturn** — historically memory CEOs 'folded like a house of cards.' IA is skeptical of Gavin Baker's 'this time is different' but argues you don't need to believe it: at **~1x forward price/book**, Samsung and SK Hynix already price a traditional −20/−40%-GM downturn, so DRAM is cheap if the LTAs even *partially* hold → he runs a **long MU / short SNDK** pair and calls **Samsung his favorite DRAM play** (logic-foundry + best HBM4). Demand signal: Micron's Japan chief says customers get **~half** the DRAM they ask for, 2027 is sold out, 2028 tighter; **SK hynix is rushing its first US DRAM fab (Ohio, on Intel's site) to beat the Dec-31 35% tax-credit deadline** → [[000660.KS]] LONG. KB: HBM = 32% of '27 DRAM wafer starts.

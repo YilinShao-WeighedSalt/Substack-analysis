@@ -4,7 +4,7 @@ title: "SerDes & High-Speed Connectivity"
 tags: []
 related: []
 created: 2024-03-10
-updated: 2026-11-25
+updated: 2026-12-01
 status: maturing
 first_seen: 2024-03-10
 ---
@@ -75,3 +75,6 @@ SerDes and high-speed connectivity emerged as a central AI infrastructure theme 
 
 ## 2026-11-25 — in-network compute (Cornelis Active Compute Fabric)
 Educational concept from the Nov-24 Semi Doped episode with Cornelis Networks CEO Lisa Spelman (Cornelis is private, spun out of Intel's Omni-Path). The usual fix for idle GPUs is **more network bandwidth**; Cornelis instead **puts AI-capable compute cores directly in the NICs and switches** — an "Active Compute Fabric" that runs collective operations (all-reduce), KV-cache movement, and MoE routing *in the network* rather than bouncing them back to GPUs. It positions against InfiniBand/NVLink, Ultra Ethernet and UALink as the scale-up/scale-out interconnect war broadens. Related datapoint this run: SemiAnalysis previewed **AMD MI550x multi-rack Ethernet scale-up** ("a new era for Ethernet beyond a single rack").
+
+## 2026-12-01 update
+**PCIe-switch pure-play (SD, Nov-30).** Microchip is carving its Data Center Solutions unit (PCIe/CXL controllers + **Switchtec PCIe switches/retimers**, incl. a 3nm Gen6 switch) into standalone **PMC Solutions** (IPO 12-18mo), creating a new public pure-play in PCIe switching vs Broadcom and Astera Labs → [[MCHP]]. Separately, IA reiterates the **on-PCB CTLE vs re-timer** tradeoff (re-timers = power-hungry/high-latency; linear EQ increasingly the first choice) → [[SMTC]].

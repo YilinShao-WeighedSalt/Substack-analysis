@@ -4,7 +4,7 @@ title: "Marvell–Lumentum: strategic vertical integration vs. a moat worth more
 tags: [m&a, optics, co-packaged-optics, marvell, lumentum]
 related: [[[MRVL]], [[LITE]], [[irrationalanalysis]], [[semidoped]], [[co-packaged-optics]], [[silicon-photonics-interconnects]]]
 created: 2026-11-01
-updated: 2026-11-07
+updated: 2026-12-01
 ---
 
 # Marvell–Lumentum: deal logic vs. standalone-moat value
@@ -60,3 +60,6 @@ Marvell DSP/ZR-dispersion IP) — "maybe not completely stupid." Weighing a LITE
 MRVL $133.55 (IA short +22% since Nov-3; −13% the day talks leaked).** The hedge is working so far; the
 LITE long is underwater on the deal-arb discount + the macro rout. Still open: antitrust path, Cloudlight
 spin-out, a counter-bid ("other buyers still circling" per SD Nov-5).
+
+## 2026-12-01 update
+**IA moves to an outright SHORT MRVL (Nov-30) @ $140.54.** Beyond the deal-is-value-destruction view, IA now attacks the product: **Ara (Marvell's 1.6T DSP) is 'complete dogshit,' universally ridiculed**; the moment TSMC **N3 wafer allocation softens**, 'Broadcom and Credo are going to vaporize Marvell.' He runs it as the hedge against his Semtech long and won't short LITE ('pinned to Marvell,' sentimental). LITE's deal-pinned slide just resolved his Oct-30 LITE long at −38.8%.

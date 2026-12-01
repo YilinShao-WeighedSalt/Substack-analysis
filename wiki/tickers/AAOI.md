@@ -4,11 +4,11 @@ title: "AAOI — Applied Optoelectronics"
 tags: []
 related: ["[[semidoped-2026-11-06-daily-update-november-6th-2026]]", "[[irrationalanalysis-2026-10-24-market-memo-dancing-in-the-rain]]", "[[irrationalanalysis-2024-12-02-communication-systems-guide]]", "[[irrationalanalysis-2025-03-15-macro-mobile-markets-mercy-intel]]", "[[irrationalanalysis-2025-08-01-august-1st-portfolio-update]]", "[[irrationalanalysis-2025-08-22-tower-semi-fabrinet-nvidia-1-6t]]", "[[irrationalanalysis-2025-12-21-2026-irrational-ideas]]", "[[irrationalanalysis-2026-03-01-aaoi-probably-worth-chasing]]", "[[irrationalanalysis-2026-03-05-march-ms-tmt-madness]]", "[[irrationalanalysis-2026-03-12-optics-basket-comments]]", "[[irrationalanalysis-2026-03-27-ofc-2026-irrational-recap]]", "[[irrationalanalysis-2026-04-05-its-just-money-made-up]]", "[[irrationalanalysis-2026-05-08-earnings-roundup-semis-optics]]", "[[irrationalanalysis-2026-05-17-high-voltage-low-competence]]", "[[globalsemiresearch-2026-06-10-cpo-not-delayed-semianalysis-wrong]]", "[[irrationalanalysis-2026-08-01-market-memo-a-tale-of-two-heroes]]", "[[irrationalanalysis-2026-08-05-orange-man-transceiver-ban]]", "[[irrationalanalysis-2026-08-09-cbrs-wolf-navitas-hbf]]", "[[semidoped-2026-11-25-daily-update-november-25th-2026]]"]
 created: 2024-12-02
-updated: 2026-11-28
+updated: 2026-12-01
 ticker: AAOI
 current_stance: long
 conviction: low
-last_review: 2026-11-28
+last_review: 2026-12-01
 ---
 ## Call log
 | date | publication | stance | px@call | thesis |
@@ -62,3 +62,10 @@ No px@call values are recorded across any entry, so quantitative P&L tracking is
 
 ## Update 2026-11-28
 - New [[semidoped]] call logged (see call log); opened at spot (px@call = current close, 0% P&L). current_stance -> long.
+
+## 2026-12-01 run update
+| date | publication | stance | px@call | thesis |
+|------|-------------|--------|---------|--------|
+| 2026-12-01 | [[irrationalanalysis]] | LONG | 40.90 | US/Texas transceiver capacity vs Coherent 5x-ing in China; 1.6x present price/book; hated dilutive mgmt = asymmetric. |
+
+**Outcome tracking (2026-12-01):** IA re-adds **LONG @ 40.90** (one of his 3 core long-book names with SMTC/AEHR). Honest track record: his Oct-24 AAOI long resolved **−42.7% ✗** into Black November — this is a re-entry at ~a third of that base. current_stance long.

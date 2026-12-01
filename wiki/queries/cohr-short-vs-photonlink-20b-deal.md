@@ -4,7 +4,7 @@ title: "Coherent: IA's laser-socket short vs. a 5-yr ~$20B PhotonLink supply dea
 tags: [optics, lasers, coherent, co-packaged-optics]
 related: ["[[COHR]]", "[[irrationalanalysis]]", "[[semidoped]]", "[[LITE]]", "[[silicon-photonics-interconnects]]"]
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-01
 ---
 
 # Coherent: persistent IA short vs. SD's billion-dollar order book
@@ -39,3 +39,6 @@ updated: 2026-11-07
 
 **Price marks at open (2026-11-07):** **COHR $169.76** (down from IA's $310 Sep-21 short entry — the short
 has worked; SD's long opens near the Black-November low).
+
+## 2026-12-01 update
+**IA reiterates the COHR SHORT (Nov-30) @ $223.79** as the hedge offsetting his AAOI long — thesis now geographic: Coherent is **5x-ing transceiver capacity in mainland China** while AAOI builds in Texas/USA, the wrong side of a decoupling. SD's 5-yr ~$20B PhotonLink supply deal remains the standing bull rebuttal; unresolved.

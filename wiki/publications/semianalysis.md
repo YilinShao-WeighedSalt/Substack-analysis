@@ -4,7 +4,7 @@ title: "SemiAnalysis"
 tags: []
 related: []
 created: 2024-01-03
-updated: 2026-11-28
+updated: 2026-12-01
 handle: semianalysis
 calls_logged: 257
 hit_rate: "15/40 (38%), ~11 open"
@@ -13,6 +13,8 @@ hit_rate: "15/40 (38%), ~11 open"
 SemiAnalysis, founded and led by Dylan Patel, is the dominant institutional-grade research publication at the intersection of semiconductor physics and capital markets, with roughly 50,000 subscribers and influence reaching investors, hyperscalers, and policymakers worldwide. The publication's edge is extraordinary supply-chain granularity — tracking fab capacity builds via satellite imagery, mapping component BoMs rack-by-rack, and modeling CoWoS/HBM wafer allocations by customer — at a depth that precedes and often shapes Wall Street consensus. Coverage spans the full stack from process node yields and advanced packaging constraints through datacenter CapEx cycles, hyperscaler custom silicon roadmaps, and foundry competitive dynamics.
 
 ## Coverage
+
+**hit_rate note (2026-12-01): holds 15/40 (38%), ~11 open — no priced call crossed 30 days; no new priced call.** The Nov-5 GOOGL LONG ($282.57) crosses 30d ~Dec-5 and the Nov-12 structural SHORT [[NVDA]] ($173.73) ~Dec-12 (both next runs; NVDA sits deep in the short's favor). **This run: 1 post — "Cybersecurity Monday: The COVID Moment Is Here" (Nov-30)** — thematic/educational, **no priced ticker** (like SA's GDPx pieces). Thesis: AI labs 'create the disease and sell the vaccine' → **$50B+ cyber-defense ARR in 2027**; CVEs up 4x YTD; RSA-break rumored (CIRG formed; Anthropic prepping a disclosure); ZDR exposed as 'a pinky promise' (OpenRouter stripped 125 endpoints); neoclouds the richest target. Ingested as domain knowledge → new theme [[ai-cybersecurity]], [[ai-software-models]]. calls_logged unchanged (257). Note: this is a fresh demand-leg read that sits in tension with IA's same-week training-oversupply bear.
 
 **hit_rate note (2026-11-28): holds 15/40 (38%), ~11 open — no priced call crossed 30 days; +1 new call.** The Nov-5 GOOGL LONG ($282.57) crosses 30d ~Dec-5 and the Nov-12 structural SHORT [[NVDA]] ($173.73) ~Dec-12 (both resolve next runs; NVDA sits deep in the short's favor at $149.30). This run: **2 posts, 1 call-bearing.** The marquee **"AWS Challenger: Trainium3 Inference & Microarchitecture Deep Dive"** (Nov-27) → new **LONG [[AMZN]] $244.43** — Trainium3 posts the best perf/$ TCO on AgentX across the whole frontier except Vera Rubin (2.28× GB300, 73.5% margin vs 53% at 135 tok/s/user), with a SOTA profiler and the 4-Hi 'Short King' HBM economics validated; reinforces (doesn't replace) the structural NVDA-moat-erosion read (Rubin still ~3.3× Trainium3/$). The 2nd post, **"Evaluating Recent Model Releases on GDPx"** (Nov-26) is educational (OpenAI 6.2 Astra #1 / Fable 5.2 #2, Gemini 4 resurgent but a distant 3rd tier — SA walks back its 'Gemini is cooked' call) — no priced ticker → [[ai-software-models]]. Opened at spot. calls_logged 256→257. New concept knowledge: Trainium3-microarch (DGE/MXFP4/SOTA-profiler) + custom-silicon-cost-per-token to [[custom-silicon-asic]]/[[ai-accelerator-competition]]; Astera-Scorpio-X-gen2-single-plane to [[serdes-high-speed-connectivity]]; GDPx-leaderboard to [[ai-software-models]].
 

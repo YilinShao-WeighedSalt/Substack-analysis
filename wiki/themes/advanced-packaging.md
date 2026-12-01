@@ -4,7 +4,7 @@ title: "Advanced Packaging"
 tags: []
 related: ["[[semidoped-2026-10-19-daily-update]]"]
 created: 2024-01-03
-updated: 2026-11-19
+updated: 2026-12-01
 status: maturing
 first_seen: 2024-01-03
 ---
@@ -121,3 +121,6 @@ The hybrid-bonding supplier fight came to a head. On **Oct-20** the market hamme
 
 ## 2026-11-19 — CoWoS capacity spreads beyond TSMC; substrate squeeze persists
 TSMC, capacity-starved, signs a **7-yr deal with 41%-owned Xintec to run the CoWoS "on-substrate" step inside a TSMC fab** (volume 2029; NT$15B CBs) and is working with **AUO on glass substrates for CoPoS** in the two ex-AUO plants. **ASE opens Lujhu phase 1 + breaks ground on phase 2** (~NT$100B invest, ~NT$80B rev/yr; capex raised 3× to $11.5B). Nvidia widened its packaging/substrate web in FQ3: **Kinsus grows Nvidia-dedicated ABF capacity >3.5×** (Nvidia funding >$1B), **SPIL** multiyear Nvidia-funded expansion to mid-2029, and **Samsung Electro-Mechanics amends its substrate deal + expands into MLCCs**. ABF substrate and CoWoS remain the binding AI-supply constraints.
+
+## 2026-12-01 update
+**Substrate buildout + HBM4 base-die economics (SD, Nov-30).** IC **package substrates** (the fine-wired boards carrying GPU dies) stay in acute shortage: **Ibiden** (>50% high-end share; Nvidia/Intel its main customers) plans **~¥2T ($12.5B)** for 4 new Gifu substrate buildings from 2030 (~4x its prior plan), shares +9.7% → [[4062.T]] LONG. HBM makers are now **paying TSMC to reserve logic capacity for HBM4 base dies**, which TechInsights puts at **>20% of HBM4 cost** — reinforcing that value accrues to the foundry/logic designer. Hanmi raised its HBM **hybrid-bonder** plant budget to ₩44.6B (completion→Jun-2027). Samsung memory to ~double 4nm wafer demand to ~30k/mo in 2027.

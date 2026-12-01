@@ -4,7 +4,7 @@ title: "Custom Silicon & ASICs"
 tags: []
 related: []
 created: 2024-02-04
-updated: 2026-11-28
+updated: 2026-12-01
 status: maturing
 first_seen: 2024-02-04
 ---
@@ -123,3 +123,6 @@ Google quietly announced **two more V8-generation TPU systems — not new silico
 ### 2026-11-28 update (Nov 25-27 scan)
 - **2026-11-27 — Trainium3 is now a verified cost-per-token challenger (SemiAnalysis deep-dive).** On the AgentX agentic-inference benchmark, Trainium3 + vLLM posts the best perf/$ TCO across the whole frontier *except* Nvidia's Vera Rubin, beating GB300 (2.28x), B300 and MI355X. The edge is cost, not speed: a modeled Trainium3 chip-hour is $1.05 vs $2.31 for GB300, per-chip throughput only ~4% higher. At 135 tok/s/user it yields a 73.5% profit margin vs GB300's 53%. Microarch wins: tiles as a first-class primitive, Descriptor Generation Engines (DGE, ~Nvidia TMA) hit peak HBM bandwidth at small messages, NeuronCore-v4 adds microscaling MXFP4/MXFP8 (quad-MXFP8 K=512), and a SOTA profiler Anthropic's perf lead prefers to Nvidia/AMD. Only 144GB HBM/chip (half GB300) — the '4-Hi Short King' thesis. Google TPU joined InferenceX the same day; both of Nvidia's biggest custom-silicon rivals now publish tokens/$ (Nvidia's own metric). Rubin NVL72 still ~3.3x Trainium3/$.
 - **2026-11-27 — Custom HBM base-die design moves to the accelerator designer.** Google is pursuing custom HBM5 for its 10th-gen TPU (~512GB) with MediaTek the lead candidate to design the HBM base die + SerDes — the logic chip at the bottom of the stack that memory makers (Samsung/SK) used to own. Nvidia took the same step in August; Samsung set up a Logic Development Team inside its memory business to respond. Whoever designs the base die sets the stack spec.
+
+## 2026-12-01 update
+**Trainium goes merchant (SD, Nov-30).** Amazon is readying **external sales of complete Trainium systems 'by the rack'** from late-2027 (testing on 3rd-party DCs/networking now; Graviton CPUs may follow); Jassy sizes the chip business at **$50B→~$100B**, with TSMC 3nm the gating constraint — discounting to sign Pinterest/Uber/Nasdaq. Pairs with SA's Nov-27 finding that Trainium3 posts **2.28x GB300 perf/$** → [[AMZN]] LONG. **MediaTek** in talks for a **NT$45B (~$1.4B)** loan to scale its custom-AI-chip business (it leads Google's HBM5 base-die design) → [[2454.TW]] LONG. Samsung Foundry bidding to 2nd-source Amazon Graviton 6 + Google Axion 3 on 2nm (2028).

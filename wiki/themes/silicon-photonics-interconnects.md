@@ -4,7 +4,7 @@ title: "Silicon Photonics & Optical Interconnects"
 tags: []
 related: ["[[irrationalanalysis-2026-10-19-ocp-global-summit-2026]]"]
 created: 2024-02-08
-updated: 2026-11-07
+updated: 2026-12-01
 status: maturing
 first_seen: 2024-02-08
 ---
@@ -156,3 +156,6 @@ Irrational Analysis's Q3 review restated its **anti-µLED thesis** emphatically 
 
 ### 2026-11-07 update
 ****µVCSEL vs µLED for slow-and-wide scale-in, and NPO standardization.** IA's Avicena deep-dive (Nov-6) frames the next scale-in battle: Credo's **µVCSEL** (reach 20-30m, cross-sellable) vs Avicena's **µLED** ('LightBundle', TSMC N12 die-to-wafer, clock-forwarded 2-4G, 'IO²' direct-drive on N3P the holy grail) which needs **~6x the fibers** and must hit **10m** reach to be commercially viable; <=5m is copper AEC (Credo/[[AVGO]]/[[MRVL]], all rumored failing at 6m). IA also insists **NPO is standardized/pluggable** (OpenCPX MSA) — rebutting the Murphy/Hurlston 'NPO isn't standardized' framing. [[COHR]] disclosed a **5-yr ~$20B PhotonLink** supply deal (rev 2028), cutting against IA's standing COHR-laser-short. [[AAOI]] booked a 1.6T Tier-1 deal ($1-1.5B) and is qualifying CPO/NPO lasers (>60% margin) with 4-5 customers.**
+
+## 2026-12-01 update
+**On-PCB CTLE vs re-timers (IA, Nov-30 Semtech earnings).** A **CTLE (continuous-time linear equalizer)** is a passive/analog signal booster; placed **on the PCB** it is pin-compatible with a **re-timer** (an active chip that fully reconstructs the signal) but adds far less latency, power and cost — which inference networks hate to pay. IA (who runs IBIS-AMI link sims in his day job) argues the Semtech CEO's commentary signals industry-wide realization that on-PCB CTLE should be a **first-class design citizen** beside re-timers, swappable as a single sim block, and that a **2nd signal-integrity customer (likely Meta)** is moving re-timers→on-PCB CTLE. Also: a planned 400mW laser will be a **MOPA** (master-oscillator power-amplifier — high output, mode-hop risk); running a 250mW-class laser at 100-150mW gains ~5-10% wall-plug efficiency and better beam profile → fewer lenses → product-yield/GM upside. → [[SMTC]] LONG, [[AAOI]] LONG (US/Texas capacity vs Coherent's China 5x), [[COHR]] SHORT (hedge).

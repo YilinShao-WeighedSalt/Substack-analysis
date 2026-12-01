@@ -4,7 +4,7 @@ title: "Qualcomm & Mobile RF Front-End"
 tags: []
 related: []
 created: 2024-02-08
-updated: 2026-09-17
+updated: 2026-12-01
 status: maturing
 first_seen: 2024-02-08
 ---
@@ -62,3 +62,6 @@ The Qualcomm and mobile RFFE theme has been tracked primarily by irrationalanaly
 
 ## Update 2026-09-17 — Apple's C2 modem lands mmWave early (Irrational Analysis)
 The Apple-modem design-out — Qualcomm's central bear case — accelerated. Apple's **C2 modem got mmWave support ahead of schedule**, surprising Qualcomm management; QCOM's planned 20% iPhone share this year was slashed to low-single-digit (contractual minimums only). Plain terms: **mmWave** (high-band 5G) is the hard part of a modem, and the reason many expected Apple to need a Verizon waiver or keep buying from Qualcomm another year; hitting it early means Apple is "fully self-sufficient and can attack Qualcomm with little repercussion." The **QTL licensing cliff (Apr-2027)** — where a big slice of Qualcomm's highest-margin licensing income resets — now has no modem-revenue offset. IA also reads the new Qualcomm/Amazon deal as low-margin backend + Alphawave SerDes work timed to distract from the Apple news. Feeds the bear side of [[qcom-short-vs-edge-ai-turnaround]].
+
+## 2026-12-01 update
+**QCOM short reiterated (IA, Nov-30).** IA keeps QCOM as a core **SHORT** in his long/short book: ByteDance backend design wins 'either dead or will be dead soon because of politics,' and the **datacenter CPU program is 'a shitshow'** per multiple sources. Consistent with the long-running [[qcom-short-vs-edge-ai-turnaround]] thesis.

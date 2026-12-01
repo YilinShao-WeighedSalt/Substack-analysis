@@ -4,11 +4,11 @@ title: "SNDK — Sandisk"
 tags: []
 related: ["[[irrationalanalysis-2025-10-01-partial-mea-culpa-sandisk-marvell]]", "[[irrationalanalysis-2025-12-21-2026-irrational-ideas]]", "[[irrationalanalysis-2026-01-16-memory-madness]]", "[[irrationalanalysis-2026-03-05-march-ms-tmt-madness]]", "[[globalsemiresearch-2026-04-07-memory-suppliers-hold-all-cards]]", "[[semidoped-2026-05-04-capex-memory-tax-deepseek-nand]]", "[[semidoped-2026-08-14-daily-update]]", "[[semidoped-2026-08-17-daily-update]]", "[[semidoped-2026-08-27-daily-update]]", "[[semidoped-2026-09-04-daily-update-september-4th]]", "[[semidoped-2026-10-06-daily-update]]"]
 created: 2025-10-01
-updated: 2026-11-07
+updated: 2026-12-01
 ticker: SNDK
-current_stance: long
+current_stance: short
 conviction: medium
-last_review: 2026-11-07
+last_review: 2026-12-01
 ---
 ## Call log
 | date | publication | stance | px@call | thesis |
@@ -45,3 +45,10 @@ No px@call values are recorded across any entry, so quantitative performance tra
 
 ## 2026-11-07 run update
 **Resolution (Oct-7 batch, 30d):** SD LONG ($1,660.46, YMTC NAND-shortage-to-2029 / BiCS Gen10) → $806.43 = **−51.4% LOSS ✗** — NAND momentum leveling (Kioxia guide) + the macro rout halved it.
+
+## 2026-12-01 run update
+| date | publication | stance | px@call | thesis |
+|------|-------------|--------|---------|--------|
+| 2026-12-01 | [[irrationalanalysis]] | SHORT | 94.39 | Pair short vs MU long — structurally bearish NAND flash vs cautiously-bullish DRAM. |
+
+**Outcome tracking (2026-12-01):** IA **SHORT @ 94.39** as the NAND leg of a long-MU/short-SNDK pair (reverses his own Oct-2025 bullish SNDK pivot). At a 3-mo low already. current_stance short (contested — this is a trading-book pair, not a structural reversal of the earlier long thesis).

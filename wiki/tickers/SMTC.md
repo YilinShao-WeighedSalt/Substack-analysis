@@ -4,11 +4,11 @@ title: "SMTC — Semtech"
 tags: []
 related: ["[[irrationalanalysis-2025-06-15-marvell-management-bluffing-serdes-failure]]", "[[irrationalanalysis-2025-09-13-hot-chips-2025-recap]]", "[[irrationalanalysis-2025-12-15-serdes-wars-mediatek-tpu-semtech]]", "[[irrationalanalysis-2025-12-21-2026-irrational-ideas]]", "[[irrationalanalysis-2026-01-16-memory-madness]]", "[[irrationalanalysis-2026-03-27-ofc-2026-irrational-recap]]", "[[irrationalanalysis-2026-04-24-intel-cheap-price-book]]", "[[irrationalanalysis-2026-07-01-q2-consolidated-holdings]]", "[[irrationalanalysis-2026-08-01-market-memo-a-tale-of-two-heroes]]", "[[irrationalanalysis-2026-08-09-cbrs-wolf-navitas-hbf]]", "[[semidoped-2026-09-22-daily-update]]", "[[irrationalanalysis-2026-10-19-ocp-global-summit-2026]]"]
 created: 2025-06-15
-updated: 2026-10-23
+updated: 2026-12-01
 ticker: SMTC
 current_stance: long
 conviction: high
-last_review: 2026-10-23
+last_review: 2026-12-01
 ---
 ## Call log
 | date | publication | stance | px@call | thesis |
@@ -51,3 +51,10 @@ No px@call prices are recorded across any of the seven entries, so precise retur
 | 2026-11-24 | [[semidoped]] | LONG | 104.13 | Record FQ3 $423.0M (+58% YoY), guides FQ4 to ~$480M — copper+optics AI-connectivity demand. |
 
 **Outcome tracking (2026-11-25):** New **SD LONG** @ 104.13 — record + sequential guide-up. Opened at spot. Note: IA's Sep-22 SMTC long resolved −18.8% earlier; SMTC remains ~3-mo low despite the beat. current_stance long.
+
+## 2026-12-01 run update
+| date | publication | stance | px@call | thesis |
+|------|-------------|--------|---------|--------|
+| 2026-12-01 | [[irrationalanalysis]] | LONG | 97.36 | On-PCB CTLE (linear EQ) beats power/latency re-timers; 2nd signal-integrity customer likely Meta; broke his $200K cap to add. |
+
+**Outcome tracking (2026-12-01):** IA opens a high-conviction **LONG @ 97.36** — argues the market panic-sold a beat (FQ3 $423M EPS $1.17 vs $1.13; FQ4 guide $475-485M **above** the $449M consensus, per CNBC/FactSet) over 'bean-counting' seasonality. Thesis = on-PCB CTLE becoming a first-class design citizen vs re-timers (latency/power/pin-compat). SD's Nov-24 LONG (104.13) sits −6.5%. current_stance long, conviction high.

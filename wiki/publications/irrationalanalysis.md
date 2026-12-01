@@ -4,15 +4,17 @@ title: "Irrational Analysis"
 tags: []
 related: []
 created: 2024-01-06
-updated: 2026-11-28
+updated: 2026-12-01
 handle: irrationalanalysis
-calls_logged: 654
-hit_rate: "37/76 (49%), ~12 open"
+calls_logged: 666
+hit_rate: "38/78 (49%), ~20 open"
 ---
 ## Profile
 Irrational Analysis is a technically-driven semiconductor and datacenter-infrastructure publication written from a practitioner's engineering perspective. Coverage spans AI compute, memory, optical interconnects, custom silicon, and power semis, with a strong emphasis on chip architecture, process node dynamics, and supply-chain signal-reading. The author writes with high conviction and a willingness to publicly revise wrong calls, mixing bottom-up technical diligence with opportunistic macro overlays.
 
 ## Coverage
+
+**hit_rate note (2026-12-01): 37/76 → 38/78 (49%) — the Oct-30 "Dead Inside" batch resolves 1W/1L.** **SHORT [[INTC]] ($65.76) → $57.40 = short +12.7% WIN ✓** (the wafer-not-substrate/planning-incompetence short tracked hard), **LONG [[LITE]] ($840.70) → $514.63 = −38.8% LOSS ✗** (the UHP-laser-moat long gutted as Lumentum stayed pinned to the −18% Marvell slide). The Nov-3 Marvellous batch (SHORT MRVL $171.97, LONG LITE $680.16) + Nov-6 Avicena (LONG CRDO $112.33) cross 30d ~Dec-3/6 (next run). **This run: 1 post — "TomorrowX Irrational Recap + SMTC Earnings + Updated Market Thoughts" (Nov-30)** — IA's first real **long/short book** of the loop (net ±$500K): **5 LONG** ([[SMTC]] $97.36 on-PCB-CTLE-beats-retimers / 2nd-SI-customer-Meta / broke-his-$200K-cap, [[AAOI]] $40.90 US-capacity-vs-China / 1.6x-P/B, [[AEHR]] $43.60 systolic-array-reliability-test, [[MU]] $646.95 1x-fwd-P/B-cheap, [[005930.KS]] ₩192,900 favorite-DRAM), **5 SHORT** ([[SNDK]] $94.39 pair-vs-MU, [[QCOM]] $179.27 ByteDance-dead/CPU-shitshow, [[MRVL]] $140.54 Ara-dogshit/hedge-vs-SMTC, [[COHR]] $223.79 China-geography/hedge-vs-AAOI, [[AMD]] $424.54 OpenAI-exposure/ASIC-proliferation), **2 NEUTRAL** ([[CBRS]] $94.24 CS-4-better-wait-6mo, [[INTC]] $57.40 buy-under-2x-P/B). Also a notable **capex-bear turn** — 'training-induced oversupply,' OpenAI in distress, neolabs unjustified (→ [[ai-infrastructure-capex]]) — and the Semtech-earnings read that on-PCB CTLE is becoming a first-class design citizen vs re-timers (→ [[silicon-photonics-interconnects]]/[[serdes-high-speed-connectivity]]). +12 calls (654 → 666). All 10 directional opened at spot.
 
 **hit_rate note (2026-11-28): holds 37/76 (49%), ~12 open — no new post in window, no 30d crossing.** Last post is still the Nov-16 "Guillotines and Gigawatts" macro memo (ingested Nov-19); the author remains de-levered/on vacation. The **Oct-30 "Dead Inside" batch (SHORT [[INTC]] $65.76, LONG [[LITE]] $840.70; NEUT MRVL) crosses 30d ~Nov-29 — one day out, resolves next run** (INTC now $54.47 → the short tracking hard in its favor, −17% from call; LITE to be priced next run). The Nov-3/6 Marvell-deal + Avicena batch (SHORT MRVL, LONG LITE/CRDO) crosses 30d ~Dec-3/6. calls_logged unchanged (654).
 

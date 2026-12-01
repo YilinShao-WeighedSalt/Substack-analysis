@@ -4,11 +4,11 @@ title: "AMZN — Amazon"
 tags: []
 related: ["[[semianalysis-2026-10-23-amazons-trainium-takes-a-strike]]", "[[semianalysis-2024-03-13-ai-datacenter-energy-race]]", "[[irrationalanalysis-2024-07-16-astera-labs-revenue-implosion]]", "[[semianalysis-2024-12-03-trainium2-architecture-networking]]", "[[semianalysis-2024-12-11-scaling-laws-o1-pro-reasoning-failures]]", "[[semianalysis-2024-12-25-gb300-b300-reasoning-inference]]", "[[semianalysis-2025-01-15-ai-diffusion-export-controls]]", "[[semianalysis-2025-06-11-new-ai-networks-ultra-ethernet-uec]]", "[[semianalysis-2025-06-13-amd-mi350x-mi400-mi500]]", "[[semianalysis-2025-07-03-deepseek-debrief-128-days]]", "[[semianalysis-2025-07-30-robotics-levels-of-autonomy]]", "[[semianalysis-2025-09-03-amazons-ai-resurgence-aws-anthropic]]", "[[semianalysis-2025-09-10-rubin-cpx-specialized-accelerator-rack]]", "[[semianalysis-2025-11-06-clustermax-gpu-cloud-rating]]", "[[semianalysis-2025-12-04-aws-trainium3-deep-dive-challenger-approaching]]", "[[globalsemiresearch-2026-04-16-marvell-next-chip-giant]]", "[[semianalysis-2026-05-01-ai-value-capture-model-labs]]", "[[semianalysis-2026-05-27-anthropic-bedrock-drive-aws-margins-higher]]", "[[semianalysis-2026-06-30-tokenbudgeting-enterprise-token-spend]]", "[[semidoped-2026-11-26-daily-update-november-26th-2026]]", "[[semianalysis-2026-11-27-trainium3-inference-microarchitecture]]"]
 created: 2024-03-13
-updated: 2026-11-28
+updated: 2026-12-01
 ticker: AMZN
 current_stance: long
 conviction: medium
-last_review: 2026-11-28
+last_review: 2026-12-01
 ---
 ## Call log
 | date | publication | stance | px@call | thesis |
@@ -69,3 +69,10 @@ No px@call values are recorded across any entry in this log, making quantitative
 ## Update 2026-11-28
 - New [[semidoped]] call logged (see call log); opened at spot (px@call = current close, 0% P&L). current_stance -> long.
 - New [[semianalysis]] call logged (see call log); opened at spot (px@call = current close, 0% P&L). current_stance -> long.
+
+## 2026-12-01 run update
+| date | publication | stance | px@call | thesis |
+|------|-------------|--------|---------|--------|
+| 2026-12-01 | [[semidoped]] | LONG | 254.12 | Readying external Trainium 'by the rack' from late-2027; Jassy sizes it $50B->~$100B; TSMC 3nm the constraint; signing Pinterest/Uber/Nasdaq. |
+
+**Outcome tracking (2026-12-01):** SD **LONG @ 254.12** — Amazon testing Trainium in 3rd-party DCs/networking to sell complete systems externally (late-2027; Graviton CPUs may follow). Cross-source: SA's Nov-27 Trainium3 deep-dive (2.28x GB300 perf/$) is the demand case. Reinforces SA's standing AMZN LONG (Nov-27 $244.43). current_stance long.
