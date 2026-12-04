@@ -4,11 +4,11 @@ title: "TSLA — Tesla"
 tags: []
 related: ["[[irrationalanalysis-2024-08-17-background-proof-guide-on-ai]]", "[[irrationalanalysis-2024-12-31-year-end-portfolio-performance]]", "[[semianalysis-2025-06-25-ai-training-grid-blackout]]", "[[semianalysis-2026-06-08-unitree-dominate-global-robotics]]", "[[semidoped-2026-11-27-daily-update-november-27th-2026]]"]
 created: 2024-08-17
-updated: 2026-11-28
+updated: 2026-12-04
 ticker: TSLA
 current_stance: neutral
 conviction: low
-last_review: 2026-11-28
+last_review: 2026-12-04
 ---
 ## Call log
 | date | publication | stance | px@call | thesis |
@@ -27,3 +27,10 @@ No px@call values are available for any entry, so directional assessment is base
 
 ## Update 2026-11-28
 - New [[semidoped]] call logged (see call log); opened at spot (px@call = current close, 0% P&L). current_stance -> neutral.
+
+## 2026-12-04 run update
+| date | publication | stance | px@call | thesis |
+|------|-------------|--------|---------|--------|
+| 2026-12-03 | [[semidoped]] | NEUTRAL | 424.59 | Scrapped the AI4.5 car chip (couldn't move data fast enough); weighing lower-power AI5/AI6; leans on Intel 14A as a fab backup + Samsung Taylor Fab 1 (allocated, Tesla 2nm leads) → silicon roadmap in flux. |
+
+**Outcome tracking (2026-12-04):** SD **NEUTRAL @ $424.59** (TSLA at its 3-mo high). Continuation of the Nov-27 "AI5 slips to 2028" neutral — the car-chip queue keeps slipping (AI4.5 cancelled). current_stance neutral.

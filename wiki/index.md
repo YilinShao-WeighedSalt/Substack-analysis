@@ -2,7 +2,7 @@
 type: overview
 title: "Wiki Index"
 created: 2026-06-17
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 # Wiki Index
@@ -235,6 +235,10 @@ updated: 2026-12-01
 - [[semidoped]] — Semi Doped
 
 ## Sources
+- [[irrationalanalysis-2026-12-02-earnings-roundup-marvell-and-credo]] — IA live earnings teardown: re-shorts ~$800K to market-neutral; SHORT MRVL (FY2038 $263B merger math a bubble tell, spin out Cloudlight), LONG CRDO (DSP beats Ara "garbage", rev doubled $540M); ALAB caught strays
+- [[semidoped-2026-12-01-daily-update-december-1st-2026]] — SD: Huang under oath + Trump floats Nvidia stake (NEUT NVDA); WSTS $1.8T chip market (+127%); Nvidia-Cerebras Dynamo inference deal (NEUT CBRS); Anthropic "galactic" lattice attack (no cipher broken)
+- [[semidoped-2026-12-02-daily-update-december-2nd-2026]] — SD: Huang concedes chips reached China + DOJ subpoena (NEUT NVDA); Amazon Trainium3SR HBM-free decode chip (LONG AMZN); Marvell raises FY28>$22B but −6% AH (NEUT MRVL); Micron tighter '27&'28 (LONG MU)
+- [[semidoped-2026-12-03-daily-update-december-3rd-2026]] — SD: GC Teter contradicts Huang; Meta ~375MW Google TPU lease, TPU7x 2.3× cost edge (LONG GOOGL); Terafab/Tesla lean on Intel 14A (LONG INTC); IDC — memory breaks 2027 for phones/PCs; Tesla scraps AI4.5 (NEUT TSLA)
 - [[irrationalanalysis-2026-11-30-tomorrowx-irrational-recap-smtc-earnings]] — IA opens a long/short book (±$500K): LONG SMTC/AAOI/AEHR/MU/005930, SHORT SNDK/QCOM/MRVL/COHR/AMD, NEUT CBRS/INTC; on-PCB-CTLE-beats-retimers; training-oversupply bear
 - [[semianalysis-2026-11-30-cybersecurity-monday-covid-moment]] — SA thematic: AI labs 'sell the vaccine for the disease' → $50B+ cyber-defense ARR 2027; CVEs 4×, RSA-break rumor, ZDR exposed (no priced ticker)
 - [[semidoped-2026-11-30-daily-update-november-30th-2026]] — SD: Amazon external Trainium-by-the-rack (LONG AMZN); SK hynix US DRAM fab/35%-credit (LONG 000660); Microchip→PMC PCIe-switch carve-out (LONG MCHP); Ibiden ¥2T substrates (LONG 4062.T); MediaTek NT$45B loan (LONG 2454); Gigabyte export overhang (NEUT 2376.TW)

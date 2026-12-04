@@ -4,15 +4,17 @@ title: "Irrational Analysis"
 tags: []
 related: []
 created: 2024-01-06
-updated: 2026-12-01
+updated: 2026-12-04
 handle: irrationalanalysis
-calls_logged: 666
-hit_rate: "38/78 (49%), ~20 open"
+calls_logged: 668
+hit_rate: "39/80 (49%), ~20 open"
 ---
 ## Profile
 Irrational Analysis is a technically-driven semiconductor and datacenter-infrastructure publication written from a practitioner's engineering perspective. Coverage spans AI compute, memory, optical interconnects, custom silicon, and power semis, with a strong emphasis on chip architecture, process node dynamics, and supply-chain signal-reading. The author writes with high conviction and a willingness to publicly revise wrong calls, mixing bottom-up technical diligence with opportunistic macro overlays.
 
 ## Coverage
+
+**hit_rate note (2026-12-04): 38/78 → 39/80 (49%) — the Nov-3 "Marvellous" batch resolves 1W/1L.** **SHORT [[MRVL]] ($171.97) → $153.92 = short +10.5% WIN ✓** (the Lumentum-value-destruction hedge paid as MRVL kept sliding), **LONG [[LITE]] ($680.16) → $587.32 = −13.6% LOSS ✗** (the hold-for-LTCG / kill-the-deal leg stayed pinned to the sliding Marvell stock). The Nov-6 Avicena LONG [[CRDO]] ($112.33) is 28d — crosses ~Dec-6 (next run); CRDO flat since ($113.02). The Nov-30 ±$500K book (10 directional) is 4d old, open. **This run: 1 post — "[Earnings Roundup] Marvell and Credo 4QCY26" (Dec-2)** — a live, profane teardown IA credits with "single-handedly breaking the small rally in semis." He **re-shorted ~$800K to market-neutral**. Calls: **SHORT [[MRVL]] $153.92** (the S-4's $263.1B-by-FY2038 combined-co math = a bubble tell; Ara DSP "garbage"; spin out Cloudlight or bleed share to Broadcom/Credo/Coherent; the one real synergy = OCS link-retraining DSP co-design) + **LONG [[CRDO]] $113.02** ("very bullish Credo DSP vs Marvell Ara garbage"; FQ2 rev doubled to $540.2M; risks = xAI concentration, soft GM, unproven 1.6T AEC at 5m, "revolting" MMF cost on the 50m ALC). [[ALAB]] "caught strays" (killed AH, no position). +2 calls (666 → 668). Both opened at spot. (→ [[marvell-lumentum-deal]], [[silicon-photonics-interconnects]], [[serdes-high-speed-connectivity]].)
 
 **hit_rate note (2026-12-01): 37/76 → 38/78 (49%) — the Oct-30 "Dead Inside" batch resolves 1W/1L.** **SHORT [[INTC]] ($65.76) → $57.40 = short +12.7% WIN ✓** (the wafer-not-substrate/planning-incompetence short tracked hard), **LONG [[LITE]] ($840.70) → $514.63 = −38.8% LOSS ✗** (the UHP-laser-moat long gutted as Lumentum stayed pinned to the −18% Marvell slide). The Nov-3 Marvellous batch (SHORT MRVL $171.97, LONG LITE $680.16) + Nov-6 Avicena (LONG CRDO $112.33) cross 30d ~Dec-3/6 (next run). **This run: 1 post — "TomorrowX Irrational Recap + SMTC Earnings + Updated Market Thoughts" (Nov-30)** — IA's first real **long/short book** of the loop (net ±$500K): **5 LONG** ([[SMTC]] $97.36 on-PCB-CTLE-beats-retimers / 2nd-SI-customer-Meta / broke-his-$200K-cap, [[AAOI]] $40.90 US-capacity-vs-China / 1.6x-P/B, [[AEHR]] $43.60 systolic-array-reliability-test, [[MU]] $646.95 1x-fwd-P/B-cheap, [[005930.KS]] ₩192,900 favorite-DRAM), **5 SHORT** ([[SNDK]] $94.39 pair-vs-MU, [[QCOM]] $179.27 ByteDance-dead/CPU-shitshow, [[MRVL]] $140.54 Ara-dogshit/hedge-vs-SMTC, [[COHR]] $223.79 China-geography/hedge-vs-AAOI, [[AMD]] $424.54 OpenAI-exposure/ASIC-proliferation), **2 NEUTRAL** ([[CBRS]] $94.24 CS-4-better-wait-6mo, [[INTC]] $57.40 buy-under-2x-P/B). Also a notable **capex-bear turn** — 'training-induced oversupply,' OpenAI in distress, neolabs unjustified (→ [[ai-infrastructure-capex]]) — and the Semtech-earnings read that on-PCB CTLE is becoming a first-class design citizen vs re-timers (→ [[silicon-photonics-interconnects]]/[[serdes-high-speed-connectivity]]). +12 calls (654 → 666). All 10 directional opened at spot.
 

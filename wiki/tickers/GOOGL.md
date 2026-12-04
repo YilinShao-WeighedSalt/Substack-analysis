@@ -4,11 +4,11 @@ title: "GOOGL — Alphabet"
 tags: []
 related: ["[[semidoped-2026-11-17-google-built-two-new-tpus-8i-max-8tx]]", "[[semidoped-2026-11-10-daily-update-november-10th-2026]]", "[[semianalysis-2026-11-05-tpu-strikes-the-king]]", "[[semidoped-2026-10-01-daily-update-october-1st-2026]]", "[[irrationalanalysis-2026-09-06-hot-chips-2026-irrational-recap]]", "[[semianalysis-2026-09-07-tpu-inferencex-full-steam]]", "[[semianalysis-2024-03-13-ai-datacenter-energy-race]]", "[[semianalysis-2024-05-07-openai-doomed-et-tu-microsoft]]", "[[citrini-2024-06-03-annual-review-ai-highlights]]", "[[semianalysis-2024-09-04-multi-datacenter-openai-google]]", "[[semianalysis-2024-12-11-scaling-laws-o1-pro-reasoning-failures]]", "[[semianalysis-2025-01-15-ai-diffusion-export-controls]]", "[[semianalysis-2025-01-31-deepseek-cost-training-closed-model-margins]]", "[[semianalysis-2025-07-03-deepseek-debrief-128-days]]", "[[semianalysis-2025-08-13-gpt5-ad-monetization-superapp]]", "[[semianalysis-2025-09-03-amazons-ai-resurgence-aws-anthropic]]", "[[semianalysis-2025-09-10-rubin-cpx-specialized-accelerator-rack]]", "[[semianalysis-2025-11-06-clustermax-gpu-cloud-rating]]", "[[citrini-2025-11-27-carving-up-the-tpu]]", "[[semianalysis-2025-11-28-tpuv7-google-challenges-nvidia]]", "[[globalsemiresearch-2026-04-16-marvell-next-chip-giant]]", "[[semianalysis-2026-05-27-anthropic-bedrock-drive-aws-margins-higher]]", "[[semianalysis-2026-08-07-gemini-cooked-gcp-cooking]]", "[[semidoped-2026-09-03-daily-update-september-3rd]]", "[[semidoped-2026-09-04-daily-update-september-4th]]", "[[semianalysis-2026-09-23-clustermax-30-the-industry-standard]]", "[[semidoped-2026-10-06-daily-update]]"]
 created: 2024-03-13
-updated: 2026-11-28
+updated: 2026-12-04
 ticker: GOOGL
 current_stance: long
 conviction: medium
-last_review: 2026-11-28
+last_review: 2026-12-04
 ---
 ## Call log
 | date | publication | stance | px@call | thesis |
@@ -90,3 +90,10 @@ No px@call values are recorded in this log, precluding quantitative P&L assessme
 
 ## Outcome tracking update 2026-11-28 (resolution)
 - **SD 2026-10-28 LONG (@320.58) -> 273.10 = -14.8% LOSS X** - external-TPU-pull long; crossed 30d in the Nov-28 run. Part of the Oct 26-28 batch that resolved **0W/12L** (the late-October top round-tripped through Black November + the Nov drawdown). Entry level, not thesis, decided it.
+
+## 2026-12-04 run update
+| date | publication | stance | px@call | thesis |
+|------|-------------|--------|---------|--------|
+| 2026-12-03 | [[semidoped]] | LONG | 291.63 | TPU7x undercuts GB300 2.3× on cost/token ($0.013 vs $0.030, SemiAnalysis InferenceX); Meta near a 5-yr ~375MW Crux AI lease (tens of $B) + a similar Google Cloud deal — external-TPU demand inflecting. |
+
+**Outcome tracking (2026-12-04):** SD reaffirms **LONG @ $291.63**. Caveat SD prints: the $1.03 vs $2.31/chip-hr figures are hyperscaler OWNERSHIP costs, not rental, so the cost edge may not transfer to renters. Backs SA's standing TPU bull (Nov-5 GOOGL long crosses 30d next run). current_stance long.

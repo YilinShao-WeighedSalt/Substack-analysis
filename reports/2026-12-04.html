@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Substack Semi Scan</title>
+<meta name="description" content="Visual intelligence brief from Irrational Analysis + Semi Doped, Dec 1–3 2026: Marvell's merger math breaks the rally, custom silicon keeps winning.">
+<style>
+:root{ color-scheme:light;
+  --page:#f6f7f9;--surface:#fbfcfd;--surface-2:#f1f3f5;
+  --ink:#0b0b0b;--sec:#52514e;--muted:#8a8983;
+  --grid:#e3e4e0;--base:#c6c6bf;--border:rgba(11,11,11,.10);--accent:#2a78d6;
+  --pub-irrational:#2a78d6;--pub-semianalysis:#eb6834;--pub-semidoped:#1baf7a;
+  --long:#0ca30c;--short:#d03b3b;--neutral:#8a8983;--gain:#0ca30c;--loss:#d03b3b;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme=light])){ color-scheme:dark;
+  --page:#0c0d0e;--surface:#191a1b;--surface-2:#212223;
+  --ink:#fff;--sec:#c3c2b7;--muted:#8a8983;
+  --grid:#2c2c2a;--base:#3a3a37;--border:rgba(255,255,255,.11);--accent:#3987e5;
+  --pub-irrational:#3987e5;--pub-semianalysis:#d95926;--pub-semidoped:#199e70;}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--page);color:var(--ink);font-family:var(--sans);line-height:1.5;
+  -webkit-font-smoothing:antialiased;padding:0 16px 64px}
+.wrap{max-width:960px;margin:0 auto}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+h1,h2,h3{line-height:1.2;margin:0}
+section{margin-top:34px}
+.sec-h{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);
+  font-weight:700;margin-bottom:12px;border-bottom:1px solid var(--border);padding-bottom:6px}
+/* masthead */
+header{padding-top:30px}
+.title{font-size:1.9rem;font-weight:800;letter-spacing:-.02em}
+.title span{color:var(--accent)}
+.sub{color:var(--sec);margin-top:6px;font-size:.95rem;max-width:760px}
+.daterange{font-family:var(--mono);color:var(--muted);font-size:.8rem;margin-top:8px;letter-spacing:.02em}
+.srcs{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;font-size:.82rem}
+.src{display:flex;align-items:center;gap:7px;color:var(--sec);font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.d-ir{background:var(--pub-irrational)} .d-sa{background:var(--pub-semianalysis)} .d-sd{background:var(--pub-semidoped)}
+/* run status */
+.runstatus{margin-top:16px;font-size:.8rem;color:var(--sec);background:var(--surface-2);
+  border:1px solid var(--border);border-radius:8px;padding:10px 13px;font-family:var(--mono)}
+.ok{color:var(--gain);font-weight:700} .no{color:var(--muted);font-weight:700}
+/* hero tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:15px 16px}
+.tile .big{font-size:2.1rem;font-weight:800;font-family:var(--mono);letter-spacing:-.02em;line-height:1}
+.tile .lbl{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:8px;font-weight:700}
+.tile .note{font-size:.72rem;color:var(--sec);margin-top:6px}
+.distbar{display:flex;height:10px;border-radius:5px;overflow:hidden;margin-top:11px;gap:2px;background:transparent}
+.distbar i{display:block}
+.distbar .l{background:var(--long)} .distbar .n{background:var(--neutral)} .distbar .s{background:var(--short)}
+.distlegend{display:flex;gap:10px;font-size:.66rem;color:var(--sec);margin-top:7px;font-family:var(--mono)}
+.distlegend b{font-weight:700}
+/* call board */
+table{width:100%;border-collapse:collapse;font-size:.83rem}
+thead th{text-align:left;font-size:.66rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);
+  font-weight:700;padding:0 8px 8px;border-bottom:1px solid var(--border)}
+tbody td{padding:11px 8px;border-bottom:1px solid var(--border);vertical-align:middle}
+tbody tr:hover{background:var(--surface-2)}
+.tk{font-family:var(--mono);font-weight:700;font-size:.9rem}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:.68rem;font-weight:700;
+  padding:3px 7px;border-radius:5px;white-space:nowrap;font-family:var(--mono)}
+.c-l{background:color-mix(in srgb,var(--long) 16%,transparent);color:var(--long)}
+.c-s{background:color-mix(in srgb,var(--short) 16%,transparent);color:var(--short)}
+.c-n{background:color-mix(in srgb,var(--neutral) 16%,transparent);color:var(--sec)}
+.pub{display:inline-flex;align-items:center;gap:6px;font-size:.74rem;color:var(--sec);white-space:nowrap;font-weight:600}
+.thesis{color:var(--sec);font-size:.8rem;max-width:340px}
+.px{font-family:var(--mono);font-weight:600;white-space:nowrap}
+.pnl{font-family:var(--mono);font-weight:700;white-space:nowrap}
+.pnl.flat{color:var(--muted)} .pnl.g{color:var(--gain)} .pnl.r{color:var(--loss)}
+.spk{width:104px;height:30px;display:block}
+td.c{text-align:center}
+/* spotlights */
+.spots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px}
+.card.top{border-top:3px solid var(--accent)}
+.spot-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.spot-tk{font-family:var(--mono);font-weight:800;font-size:1.15rem}
+.spot-name{font-size:.72rem;color:var(--muted);font-weight:600;margin-top:2px}
+.spot-px{font-family:var(--mono);font-weight:700;font-size:1.05rem;text-align:right}
+.spotspk{width:100%;height:60px;display:block;margin:12px 0 4px}
+.rngbar{margin:12px 0 4px}
+.rngtrack{position:relative;height:6px;background:var(--base);border-radius:3px;margin:16px 0 4px}
+.rngfill{position:absolute;top:0;height:6px;border-radius:3px;background:var(--accent);opacity:.28}
+.rngmark{position:absolute;top:-4px;width:14px;height:14px;border-radius:50%;background:var(--surface);
+  border:3px solid var(--accent);transform:translateX(-50%)}
+.rnglabels{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.66rem;color:var(--muted)}
+.rngcap{font-size:.62rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:2px}
+.bullets{margin:10px 0 0;padding-left:0;list-style:none}
+.bullets li{font-size:.8rem;color:var(--sec);padding-left:16px;position:relative;margin-top:7px}
+.bullets li::before{content:"";position:absolute;left:3px;top:8px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.crit{font-size:.72rem;color:var(--sec);margin-top:11px;padding-top:9px;border-top:1px dashed var(--border);font-style:italic}
+.conf{font-weight:700;font-style:normal;font-family:var(--mono);letter-spacing:.03em}
+.conf.hi{color:var(--gain)} .conf.med{color:var(--pub-semianalysis)} .conf.lo{color:var(--loss)}
+/* scorecards */
+.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.score{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:15px;border-top:3px solid var(--base)}
+.score.ir{border-top-color:var(--pub-irrational)} .score.sa{border-top-color:var(--pub-semianalysis)} .score.sd{border-top-color:var(--pub-semidoped)}
+.score h3{font-size:.95rem;display:flex;align-items:center;gap:7px}
+.meterwrap{margin:12px 0 4px}
+.meterrow{display:flex;justify-content:space-between;font-size:.7rem;color:var(--muted);font-family:var(--mono);margin-bottom:5px}
+.meter{height:8px;background:var(--base);border-radius:4px;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:4px}
+.hr{font-family:var(--mono);font-weight:800;font-size:1.3rem}
+.postlist{margin:12px 0 0;padding:0;list-style:none;font-size:.76rem}
+.postlist li{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--border);color:var(--sec)}
+.postlist .chip{flex:none}
+/* jargon */
+.jargon{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+.jterm{padding:10px 0;border-bottom:1px solid var(--border);font-size:.82rem}
+.jterm b{font-family:var(--mono);color:var(--ink);font-weight:700}
+.jterm span{color:var(--sec)}
+/* themes */
+.themes{display:flex;flex-direction:column;gap:9px}
+.throw{display:grid;grid-template-columns:168px 1fr 30px;align-items:center;gap:10px;font-size:.78rem}
+.thlbl{color:var(--sec);text-align:right;font-weight:600}
+.thtrack{background:var(--surface-2);border-radius:5px;height:18px;overflow:hidden}
+.thfill{height:100%;background:var(--accent);border-radius:5px;opacity:.8}
+.thn{font-family:var(--mono);color:var(--muted);font-size:.72rem}
+.foot{margin-top:40px;font-size:.7rem;color:var(--muted);border-top:1px solid var(--border);padding-top:14px;font-family:var(--mono)}
+@media(max-width:720px){
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .spots{grid-template-columns:1fr}
+  .scores{grid-template-columns:1fr}
+  .jargon{grid-template-columns:1fr}
+  .thesis{max-width:200px}
+  .title{font-size:1.5rem}
+  .throw{grid-template-columns:120px 1fr 28px}
+  .hidesm{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1 class="title">Substack <span>Semi Scan</span></h1>
+  <p class="sub">Marvell's merger math breaks the semis rally — guiding a <b>$263B combined company by FY2038</b> while the buyside argues over 2028 — and splits the desk: Irrational re-shorts MRVL and stays long Credo's DSP, while the custom-silicon winners (Amazon's HBM-free decode chip, Google's TPU7x) keep taking the token-cost crown as Nvidia's Huang concedes under oath that chips reached China.</p>
+  <div class="daterange">SCAN WINDOW · DEC 1 – DEC 3, 2026 · generated Dec 4</div>
+  <div class="srcs">
+    <span class="src"><span class="dot d-ir"></span>Irrational Analysis</span>
+    <span class="src"><span class="dot d-sa"></span>SemiAnalysis</span>
+    <span class="src"><span class="dot d-sd"></span>Semi Doped</span>
+  </div>
+  <div class="runstatus">
+    <span class="ok">✓ Irrational Analysis</span> — 1 post (Marvell &amp; Credo earnings) ·
+    <span class="ok">✓ Semi Doped</span> — 3 dailies (Dec 1/2/3); Dec-2 Crusoe episode educational (no call) ·
+    <span class="no">○ SemiAnalysis</span> — no new post in window (latest Nov-30, already ingested).
+    Prices: yfinance 3-mo closes (latest Dec-3). Yahoo crumb egress-blocked → P/E &amp; analyst-consensus panels omitted (not fabricated); range bars = 3-mo. All 10 calls opened at spot.
+  </div>
+</header>
+
+<!-- HERO TILES -->
+<section>
+  <div class="tiles">
+    <div class="tile">
+      <div class="big">4</div>
+      <div class="lbl">Posts scanned</div>
+      <div class="note">1 Irrational · 3 Semi Doped · 0 SemiAnalysis</div>
+    </div>
+    <div class="tile">
+      <div class="big">9</div>
+      <div class="lbl">Tickers priced</div>
+      <div class="note">+13 prior calls re-priced to resolve</div>
+    </div>
+    <div class="tile">
+      <div class="big">10</div>
+      <div class="lbl">Calls logged</div>
+      <div class="distbar">
+        <i class="l" style="width:50%"></i><i class="n" style="width:40%"></i><i class="s" style="width:10%"></i>
+      </div>
+      <div class="distlegend">
+        <span><b style="color:var(--long)">▲ 5</b> long</span>
+        <span><b style="color:var(--neutral)">● 4</b> neutral</span>
+        <span><b style="color:var(--short)">▼ 1</b> short</span>
+      </div>
+    </div>
+    <div class="tile">
+      <div class="big">Net&nbsp;long</div>
+      <div class="lbl">Book bias</div>
+      <div class="note">Long the ASIC winners &amp; memory; the lone short (MRVL) is the run's whole story.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CALL BOARD -->
+<section>
+  <div class="sec-h">Call Board · one row per logged call</div>
+  <table>
+    <thead><tr>
+      <th>Ticker</th><th>Call</th><th>Source</th><th class="hidesm">Thesis</th><th>Price</th><th class="c">3-mo</th><th class="c">P&amp;L</th>
+    </tr></thead>
+    <tbody id="board"></tbody>
+  </table>
+</section>
+
+<!-- SPOTLIGHTS -->
+<section>
+  <div class="sec-h">Ticker spotlights · the contested names</div>
+  <div class="spots" id="spots"></div>
+</section>
+
+<!-- SCORECARDS -->
+<section>
+  <div class="sec-h">Source scorecards · resolved track record</div>
+  <div class="scores">
+    <div class="score ir">
+      <h3><span class="dot d-ir"></span>Irrational Analysis</h3>
+      <div class="meterwrap">
+        <div class="meterrow"><span>hit rate</span><span class="hr">49%</span></div>
+        <div class="meter"><i style="width:49%;background:var(--pub-irrational)"></i></div>
+        <div class="meterrow" style="margin-top:5px"><span class="mono">39W / 80 resolved</span><span class="mono">~20 open</span></div>
+      </div>
+      <div style="font-size:.72rem;color:var(--sec);margin-top:8px">This run resolved <b>1W / 1L</b> (Nov-3 batch): SHORT MRVL $171.97→$153.92 = short <b style="color:var(--gain)">+10.5% ✓</b>; LONG LITE $680.16→$587.32 = <b style="color:var(--loss)">−13.6% ✗</b>.</div>
+      <ul class="postlist">
+        <li><span class="chip c-s">▼ SHORT</span><span><b class="mono">MRVL</b> — "murder-suicide merger"; re-shorted ~$800K back to market-neutral</span></li>
+        <li><span class="chip c-l">▲ LONG</span><span><b class="mono">CRDO</b> — DSP beats Marvell's Ara "garbage"; rev doubled to $540M</span></li>
+      </ul>
+    </div>
+    <div class="score sa">
+      <h3><span class="dot d-sa"></span>SemiAnalysis</h3>
+      <div class="meterwrap">
+        <div class="meterrow"><span>hit rate</span><span class="hr">38%</span></div>
+        <div class="meter"><i style="width:38%;background:var(--pub-semianalysis)"></i></div>
+        <div class="meterrow" style="margin-top:5px"><span class="mono">15W / 40 resolved</span><span class="mono">~11 open</span></div>
+      </div>
+      <div style="font-size:.72rem;color:var(--sec);margin-top:8px">No new post in window. Its <b>TPU7x InferenceX</b> data is the engine under Semi&nbsp;Doped's Google call — TPU7x at <b class="mono">$0.013</b> vs GB300's <b class="mono">$0.030</b> per M tokens.</div>
+      <ul class="postlist">
+        <li><span class="chip c-n">● —</span><span>Nov-5 GOOGL long crosses 30d next run; Nov-12 NVDA short tracking.</span></li>
+      </ul>
+    </div>
+    <div class="score sd">
+      <h3><span class="dot d-sd"></span>Semi Doped</h3>
+      <div class="meterwrap">
+        <div class="meterrow"><span>hit rate</span><span class="hr">31%</span></div>
+        <div class="meter"><i style="width:31%;background:var(--pub-semidoped)"></i></div>
+        <div class="meterrow" style="margin-top:5px"><span class="mono">88W / 284 resolved</span><span class="mono">~111 open</span></div>
+      </div>
+      <div style="font-size:.72rem;color:var(--sec);margin-top:8px">Black-November batch resolved <b>5W / 8L</b>. Standout: LONG COHR $169.76→$260.64 = <b style="color:var(--gain)">+53.5% ✓</b> — its PhotonLink call beat Irrational's COHR short.</div>
+      <ul class="postlist">
+        <li><span class="chip c-l">▲ LONG</span><span><b class="mono">AMZN · MU · GOOGL · INTC</b></span></li>
+        <li><span class="chip c-n">● NEUT</span><span><b class="mono">NVDA · MRVL · TSLA · CBRS</b></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- JARGON -->
+<section>
+  <div class="sec-h">Jargon Decoder · terms used this run</div>
+  <div class="jargon">
+    <div class="jterm"><b>Decode chip (Trainium3SR)</b> — <span>a chip just for generating tokens one-at-a-time; Amazon's uses <b>SRAM, no HBM</b>, dodging the memory shortage — 5× faster than Trainium3 alone at decode.</span></div>
+    <div class="jterm"><b>Prefill vs decode</b> — <span>prefill = the compute-heavy first pass over your prompt; decode = emitting the answer token by token. Splitting them lets each run on cheaper, specialized silicon.</span></div>
+    <div class="jterm"><b>TPU7x / InferenceX</b> — <span>Google's 7th-gen tensor chip; SemiAnalysis's benchmark shows it serving Meta's model at <b>~2.3× lower cost per token</b> than Nvidia's GB300.</span></div>
+    <div class="jterm"><b>Ara (Marvell DSP)</b> — <span>Marvell's 1.6-terabit optical DSP; Irrational calls it "dogshit," expecting Broadcom + Credo to take the socket once TSMC N3 wafer supply eases.</span></div>
+    <div class="jterm"><b>Cloudlight</b> — <span>Lumentum's in-house transceiver unit; if Marvell keeps it post-merger it competes with its own customers (Innolight, AAOI) — the "spin it out or bleed share" fight.</span></div>
+    <div class="jterm"><b>OCS link-retraining</b> — <span>optical circuit switches must re-tune every link after each switch; owning the DSP on both ends lets you pre-characterize settings and cut that delay — the real merger prize.</span></div>
+    <div class="jterm"><b>ALC / AEC (5m)</b> — <span>active linear / electrical cables; nobody yet has a working 1.6T cable at 5 meters — skew and multi-mode-fiber cost are the blockers.</span></div>
+    <div class="jterm"><b>14A / 18A (Intel)</b> — <span>Intel's next two foundry nodes; Terafab is paying to license 14A and Tesla is a backup customer — early proof Intel Foundry can win outsiders.</span></div>
+    <div class="jterm"><b>RTX PRO 5500</b> — <span>a workstation GPU with GDDR7 (not HBM) that stays legal for China; buyers are clustering 10M+ of them to train smaller models.</span></div>
+    <div class="jterm"><b>Module-LWE / "galactic"</b> — <span>the lattice math under post-quantum crypto; Anthropic's new attack is fast on paper but needs more compute "than the galaxy" — no cipher broken.</span></div>
+    <div class="jterm"><b>WSTS $1.8T</b> — <span>the chip trade group's 2026 forecast: market <b>+127% to $1.8T</b>, memory ~$1.0T of it — mostly price (ASPs), not more bits.</span></div>
+    <div class="jterm"><b>ASICs &gt; GPUs (2027)</b> — <span>DIGITIMES now expects custom accelerators to out-ship merchant GPUs for the first time next year as export rules clip Nvidia unit growth.</span></div>
+  </div>
+</section>
+
+<!-- THEMES -->
+<section>
+  <div class="sec-h">Themes in play · by mention weight</div>
+  <div class="themes" id="themes"></div>
+</section>
+
+<div class="foot">
+  Generated by the Substack Scanner routine · wiki-contextualized 3-day loop · reports/2026-12-04.html ·
+  Not financial advice. Calls are the newsletters', not the scanner's. Prices via yfinance (3-mo daily closes, latest Dec-3 2026).
+</div>
+
+</div>
+
+<script>
+const PRICES = {"MRVL": {"price": 153.92, "hi52": 286.95, "lo52": 122.28, "closes": [223.5, 225.36, 234.96, 226.91, 236.05, 218.77, 221.65, 229.66, 240.71, 244.2, 257.32, 262.3, 260.84, 258.89, 261.88, 251.84, 263.21, 264.15, 268.02, 272.23, 271.19, 286.95, 284.62, 274.6, 275.28, 265.86, 268.73, 245.28, 241.24, 227.83, 237.09, 240.42, 244.76, 223.47, 228.51, 233.78, 243.57, 251.65, 218.34, 196.4, 171.41, 171.97, 159.8, 133.55, 141.2, 154.6, 154.39, 168.8, 164.45, 156.76, 145.36, 148.74, 145.54, 138.47, 122.28, 144.74, 131.57, 130.93, 140.54, 144.93, 153.67, 153.92], "ci": 41},
+"CRDO": {"price": 113.02, "hi52": 220.83, "lo52": 99.86, "closes": [170.57, 167.75, 167.92, 160.31, 162.95, 150.09, 150.39, 161.49, 168.25, 175.89, 187.27, 192.56, 193.87, 195.97, 210.97, 192.67, 192.35, 194.79, 210.17, 218.64, 212.48, 220.83, 220.01, 211.86, 216.55, 200.84, 198.31, 179.23, 178.5, 169.7, 172.81, 171.51, 182.28, 162.77, 147.29, 151.15, 167.43, 173.69, 165.29, 150.99, 140.02, 150.91, 136.5, 112.33, 120.51, 132.89, 129.8, 141.41, 139.81, 131.51, 120.71, 123.95, 122.94, 117.76, 99.86, 122.46, 106.46, 106.79, 115.57, 120.43, 117.02, 113.02], "ci": 43},
+"AMZN": {"price": 262.47, "hi52": 270.87, "lo52": 240.35, "closes": [258.51, 256.97, 252.4, 251.89, 256.78, 253.54, 248.42, 245.96, 251.19, 253.71, 258.45, 254.98, 249.27, 249.38, 249.67, 246.15, 246.67, 249.15, 248.23, 251.52, 251.4, 256.29, 259.92, 254.06, 262.43, 259.53, 258.58, 254.08, 254.76, 250.0, 262.45, 262.63, 262.37, 250.38, 248.0, 249.09, 253.1, 254.6, 243.79, 240.35, 245.63, 250.69, 266.03, 260.21, 259.3, 266.93, 270.87, 266.17, 267.44, 266.66, 257.75, 257.89, 267.74, 257.37, 246.82, 255.39, 252.29, 244.43, 254.12, 258.74, 262.48, 262.47], "ci": 61},
+"MU": {"price": 719.51, "hi52": 1097.22, "lo52": 594.51, "closes": [1016.43, 1000.1, 1027.61, 977.26, 975.11, 923.88, 927.45, 926.4, 977.35, 1015.64, 1043.8, 1095.99, 1071.71, 1080.36, 1082.11, 1053.81, 1064.91, 1064.94, 1097.22, 1074.72, 1063.79, 1045.4, 1087.83, 1035.68, 1028.84, 988.88, 953.04, 914.13, 931.24, 878.84, 904.9, 896.07, 913.67, 856.49, 877.55, 903.7, 928.76, 983.23, 934.27, 884.74, 833.59, 855.1, 795.23, 656.39, 690.0, 733.15, 725.11, 811.3, 798.44, 778.31, 719.02, 712.42, 705.27, 690.44, 594.51, 707.7, 629.79, 601.25, 646.95, 690.46, 731.58, 719.51]},
+"GOOGL": {"price": 291.63, "hi52": 354.97, "lo52": 265.29, "closes": [338.46, 338.36, 330.65, 332.6, 338.5, 349.39, 344.98, 342.87, 347.33, 349.54, 354.97, 351.16, 337.83, 342.36, 343.92, 342.75, 340.92, 344.08, 338.24, 343.5, 346.47, 347.68, 350.5, 348.29, 351.66, 352.72, 353.78, 347.64, 349.22, 340.59, 344.18, 340.28, 334.76, 324.22, 320.21, 316.8, 320.58, 324.89, 283.82, 279.84, 278.99, 280.03, 288.93, 282.57, 284.78, 288.15, 287.38, 293.45, 298.7, 295.77, 283.72, 280.2, 282.44, 272.66, 265.29, 282.1, 279.05, 273.1, 274.96, 295.16, 299.98, 291.63], "ci": 61},
+"INTC": {"price": 60.5, "hi52": 127.39, "lo52": 51.28, "closes": [95.8, 104.47, 106.24, 100.32, 102.94, 97.19, 97.14, 101.05, 108.8, 108.6, 121.78, 123.86, 122.6, 127.39, 123.0, 116.03, 115.93, 120.23, 120.0, 119.33, 116.19, 112.5, 113.12, 107.08, 104.7, 101.35, 102.81, 98.12, 95.37, 89.85, 92.03, 91.69, 92.96, 85.49, 86.96, 90.47, 93.74, 95.53, 92.07, 65.76, 59.97, 60.55, 58.27, 52.25, 56.28, 59.37, 58.13, 62.5, 61.2, 59.66, 55.47, 55.17, 54.67, 55.72, 51.28, 59.66, 54.8, 54.47, 57.4, 59.2, 62.54, 60.5]},
+"NVDA": {"price": 151.72, "hi52": 238.86, "lo52": 125.33, "closes": [229.74, 225.12, 223.06, 218.01, 217.94, 210.62, 211.83, 213.56, 218.99, 221.92, 227.02, 228.5, 225.15, 224.22, 224.71, 228.49, 226.85, 228.02, 230.49, 233.58, 238.52, 238.86, 237.09, 230.11, 228.91, 225.96, 228.16, 220.95, 216.88, 213.79, 216.74, 216.12, 221.62, 211.87, 210.62, 215.66, 217.59, 215.04, 213.32, 204.31, 201.74, 206.36, 199.81, 181.31, 186.34, 178.38, 168.62, 173.45, 165.92, 162.59, 155.89, 155.21, 150.72, 145.75, 125.33, 164.79, 155.13, 149.06, 150.25, 152.31, 156.42, 151.72]},
+"TSLA": {"price": 424.59, "hi52": 424.59, "lo52": 343.69, "closes": [354.08, 368.16, 367.81, 363.56, 365.44, 358.97, 356.58, 358.08, 366.2, 364.27, 375.3, 378.9, 380.12, 377.94, 372.11, 357.45, 352.84, 354.81, 354.11, 370.59, 378.73, 380.68, 377.81, 375.0, 382.7, 378.03, 375.23, 367.16, 362.44, 354.72, 368.06, 373.71, 386.47, 374.58, 372.22, 391.62, 407.46, 404.22, 403.3, 399.81, 403.82, 398.5, 385.19, 343.69, 358.22, 378.05, 379.78, 390.84, 397.45, 390.22, 379.74, 380.11, 383.72, 374.41, 345.82, 385.46, 384.68, 380.14, 400.0, 413.73, 424.46, 424.59]},
+"CBRS": {"price": 122.29, "hi52": 212.41, "lo52": 81.71, "closes": [210.05, 199.77, 196.2, 191.34, 191.93, 181.21, 184.03, 190.47, 194.14, 198.37, 208.49, 212.41, 205.24, 206.41, 206.75, 196.74, 194.95, 177.65, 169.52, 166.43, 181.55, 177.1, 175.05, 167.92, 164.17, 146.62, 149.09, 141.48, 142.17, 127.21, 120.66, 118.24, 117.98, 108.94, 110.82, 108.37, 119.31, 112.56, 115.16, 109.18, 96.36, 97.82, 91.85, 81.71, 89.68, 96.7, 93.66, 101.08, 97.75, 108.72, 100.99, 104.18, 94.15, 86.96, 82.67, 98.51, 88.78, 89.68, 94.24, 99.56, 116.77, 122.29]}};
+
+function sparkSVG(closes,w,h,color,opts={}){
+  const pad=4,n=closes.length,min=Math.min(...closes),max=Math.max(...closes),rng=(max-min)||1;
+  const X=i=>pad+i*(w-2*pad)/(n-1), Y=v=>h-pad-(v-min)/rng*(h-2*pad);
+  let line=""; closes.forEach((v,i)=>line+=(i?"L":"M")+X(i).toFixed(1)+" "+Y(v).toFixed(1)+" ");
+  const area=line+"L"+X(n-1).toFixed(1)+" "+(h-pad)+" L"+X(0).toFixed(1)+" "+(h-pad)+" Z";
+  const ex=X(n-1).toFixed(1),ey=Y(closes[n-1]).toFixed(1); let call="";
+  if(opts.ci!=null){const cx=X(opts.ci).toFixed(1),cy=Y(closes[opts.ci]).toFixed(1);
+    call=(opts.refline?`<line x1="${pad}" y1="${cy}" x2="${w-pad}" y2="${cy}" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 3" opacity=".55"/>`:"")
+        +`<circle cx="${cx}" cy="${cy}" r="4" fill="none" stroke="var(--muted)" stroke-width="2"/>`;}
+  return `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" preserveAspectRatio="none" aria-hidden="true">
+    <path d="${area}" fill="${color}" fill-opacity=".11"/>
+    <path d="${line}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    ${call}<circle cx="${ex}" cy="${ey}" r="6" fill="var(--surface)"/><circle cx="${ex}" cy="${ey}" r="3.6" fill="${color}"/></svg>`;
+}
+
+const PUB={ir:{n:"Irrational",c:"var(--pub-irrational)",d:"d-ir"},sa:{n:"SemiAnalysis",c:"var(--pub-semianalysis)",d:"d-sa"},sd:{n:"Semi Doped",c:"var(--pub-semidoped)",d:"d-sd"}};
+const DIR={L:{cls:"c-l",ic:"▲",t:"LONG",col:"var(--long)"},S:{cls:"c-s",ic:"▼",t:"SHORT",col:"var(--short)"},N:{cls:"c-n",ic:"●",t:"NEUT",col:"var(--neutral)"}};
+
+const CALLS=[
+ {tk:"MRVL",dir:"S",pub:"ir",th:"\"Murder-suicide merger\"; Ara DSP garbage, CY2037 guide a bubble tell; spin out Cloudlight or bleed share to Broadcom/Credo."},
+ {tk:"CRDO",dir:"L",pub:"ir",th:"Credo DSP beats Marvell's Ara; FQ2 rev doubled to $540M. Risks: xAI exposure, GM, multi-mode-fiber cost on ALC."},
+ {tk:"AMZN",dir:"L",pub:"sd",th:"Trainium3SR: HBM-free SRAM decode chip, 512GB @ 41PB/s, ~5× Trainium3 alone. Trainium4 now 10× FP4, 8 HBM4 stacks."},
+ {tk:"GOOGL",dir:"L",pub:"sd",th:"TPU7x undercuts GB300 2.3× on cost/token; Meta near a 5-yr ~375MW lease worth tens of billions + a separate Google Cloud deal."},
+ {tk:"MU",dir:"L",pub:"sd",th:"Mehrotra at UBS: memory supply tighter in 2027 & 2028; HBM4/4E eat more wafers per bit. New fabs only from mid-2027."},
+ {tk:"INTC",dir:"L",pub:"sd",th:"14A lands external interest — Terafab licensing + Tesla as backup; Granite Rapids doubling in '27 and still short of demand."},
+ {tk:"NVDA",dir:"N",pub:"sd",th:"Huang concedes under oath some chips reached China; DOJ subpoena (witness); DIGITIMES cuts '27 units −500k; Trump floats a US stake."},
+ {tk:"MRVL",dir:"N",pub:"sd",th:"Raised FY28 to >$22B, custom silicon doubles next year — but shares fell ~6% AH on Lumentum dilution/regulatory overhang."},
+ {tk:"TSLA",dir:"N",pub:"sd",th:"Scrapped AI4.5 car chip (data-rate); weighing lower-power AI5/AI6; leans on Intel 14A backup + Samsung Taylor for 2nm."},
+ {tk:"CBRS",dir:"N",pub:"sd",th:"Joins Nvidia's Dynamo inference stack as the decode tier (CS-3/4). Vik: validation, but \"the WSE still isn't the right answer.\""}
+];
+
+const board=document.getElementById("board");
+CALLS.forEach(c=>{
+  const p=PRICES[c.tk],d=DIR[c.dir],pub=PUB[c.pub];
+  const price=p?p.price:null;
+  const pnlTxt=c.dir==="N"?"—":"flat";
+  const pnlCls=c.dir==="N"?"flat":"flat";
+  const spk=p?sparkSVG(p.closes,104,30,pub.c):"";
+  const tr=document.createElement("tr");
+  tr.innerHTML=`
+    <td class="tk">${c.tk}</td>
+    <td><span class="chip ${d.cls}">${d.ic} ${d.t}</span></td>
+    <td><span class="pub"><span class="dot ${pub.d}"></span>${pub.n}</span></td>
+    <td class="thesis hidesm">${c.th}</td>
+    <td class="px">$${price!=null?price.toFixed(2):"n/a"}</td>
+    <td class="c spk-cell">${spk}</td>
+    <td class="c pnl ${pnlCls}">${pnlTxt}</td>`;
+  board.appendChild(tr);
+});
+
+// SPOTLIGHTS
+const SPOTS=[
+ {tk:"MRVL",name:"Marvell Technology",pub:"ir",dir:"S",color:"var(--pub-irrational)",
+  bl:["IA re-shorted ~$800K to market-neutral on the S-4: standalone FY31 $79.3B, <b>combined $263.1B by FY2038</b> — guidance so far out it \"broke the semis rally.\"",
+      "Nov-3 short ($171.97) just resolved <b style='color:var(--gain)'>+10.5% ✓</b>. The real prize IA concedes: OCS link-retraining co-design, a 3–6mo project with clear ROI."],
+  crit:"Falsifier: a clean Cloudlight spin-out + N3 wafer tightness holding would defend the DSP socket. Confidence ",conf:"MED",confcls:"med"},
+ {tk:"CRDO",name:"Credo Technology",pub:"ir",dir:"L",color:"var(--pub-irrational)",
+  bl:["FQ2 revenue doubled to <b>$540.2M</b>; IA stays \"very bullish\" the DSP vs Marvell's Ara. \"Strategic self-immolation from Marvell only helps Credo.\"",
+      "But shares fell AH on a soft gross-margin outlook, and IA flags xAI concentration + \"revolting\" multi-mode-fiber cost on the 50m ALC as the live risks."],
+  crit:"Unstated assumption: ALC margins hinge on fiber cost IA itself can't price. Confidence ",conf:"MED",confcls:"med"},
+ {tk:"GOOGL",name:"Alphabet / Google TPU",pub:"sd",dir:"L",color:"var(--pub-semidoped)",
+  bl:["TPU7x serves Meta's Muse Spark 816B at <b>$0.013</b> vs GB300's <b>$0.030</b> per M tokens (SemiAnalysis InferenceX) — a 2.3× ownership-cost edge.",
+      "Meta near a 5-yr ~375MW Crux AI lease (tens of $B) <i>plus</i> a similar-size Google Cloud deal — external TPU demand, not just internal."],
+  crit:"Caveat: $1.03 vs $2.31/chip-hr are hyperscaler ownership costs, not rental prices — the edge may not transfer to renters. Confidence ",conf:"HIGH",confcls:"hi"},
+ {tk:"AMZN",name:"Amazon / AWS Trainium",pub:"sd",dir:"L",color:"var(--pub-semidoped)",
+  bl:["Trainium3SR pairs Trainium3 (prefill) with a new <b>HBM-free SRAM decode chip</b> — 512GB @ 41PB/s, ~5× Trainium3 alone, sidestepping the memory shortage entirely.",
+      "Trainium4 raised to <b>10× FP4</b> compute, 8 HBM4 stacks — reopening the Samsung/SK HBM fight for Amazon's socket; ships 2H-2027."],
+  crit:"Falsifier: a TSMC-3nm NVHBM base die would blunt Amazon's in-house memory pitch; still limited preview. Confidence ",conf:"HIGH",confcls:"hi"}
+];
+const spots=document.getElementById("spots");
+SPOTS.forEach(s=>{
+  const p=PRICES[s.tk],d=DIR[s.dir];
+  const pct=((p.price-p.lo52)/((p.hi52-p.lo52)||1))*100;
+  const spk=sparkSVG(p.closes,440,60,s.color,{ci:p.ci,refline:true});
+  const card=document.createElement("div");
+  card.className="card top";
+  card.style.borderTopColor=s.color;
+  card.innerHTML=`
+    <div class="spot-head">
+      <div>
+        <div class="spot-tk">${s.tk}</div>
+        <div class="spot-name">${s.name}</div>
+        <div style="margin-top:6px"><span class="chip ${d.cls}">${d.ic} ${d.t}</span>
+          <span class="pub" style="margin-left:4px"><span class="dot ${PUB[s.pub].d}"></span>${PUB[s.pub].n}</span></div>
+      </div>
+      <div class="spot-px">$${p.price.toFixed(2)}</div>
+    </div>
+    <div class="spotspk">${spk}</div>
+    <div class="rngtrack">
+      <div class="rngfill" style="left:0;width:100%"></div>
+      <div class="rngmark" style="left:${pct.toFixed(1)}%"></div>
+    </div>
+    <div class="rnglabels"><span>$${p.lo52.toFixed(0)}</span><span>$${p.hi52.toFixed(0)}</span></div>
+    <div class="rngcap">3-mo range · ○ marks call entry</div>
+    <ul class="bullets">${s.bl.map(b=>`<li>${b}</li>`).join("")}</ul>
+    <div class="crit">${s.crit}<span class="conf ${s.confcls}">${s.conf}</span></div>`;
+  spots.appendChild(card);
+});
+
+// THEMES
+const THEMES=[
+ ["Custom silicon & ASICs",9],
+ ["Export controls & China",8],
+ ["Memory / DRAM cycle",6],
+ ["Silicon photonics / CPO",5],
+ ["Nvidia platform & governance",5],
+ ["AI debt & lease financing",4],
+ ["SerDes & interconnect",3],
+ ["Foundry & process node",3]
+];
+const maxT=Math.max(...THEMES.map(t=>t[1]));
+const tc=document.getElementById("themes");
+THEMES.forEach(([n,v])=>{
+  const row=document.createElement("div");row.className="throw";
+  row.innerHTML=`<div class="thlbl">${n}</div><div class="thtrack"><div class="thfill" style="width:${(v/maxT*100).toFixed(0)}%"></div></div><div class="thn">${v}</div>`;
+  tc.appendChild(row);
+});
+</script>
+</body>
+</html>

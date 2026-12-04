@@ -4,11 +4,11 @@ title: "CBRS — Cerebras Systems"
 tags: []
 related: ["[[irrationalanalysis-2026-10-04-practical-parametric-yield]]", "[[irrationalanalysis-2026-10-01-q3-2026-consolidated-holdings-performance]]", "[[irrationalanalysis-2026-09-06-hot-chips-2026-irrational-recap]]", "[[irrationalanalysis-2024-10-01-cerebras-s1-initial-analysis]]", "[[irrationalanalysis-2024-10-14-cerebras-cbrs-equity-report]]", "[[irrationalanalysis-2024-12-15-tenstorrent-state-ai-hardware-startups]]", "[[irrationalanalysis-2026-05-04-cerebras-cbrs-equity-research-2026]]", "[[semidoped-2026-05-15-cerebras-ipo]]", "[[irrationalanalysis-2026-06-24-cerebras-june-2026-earnings]]", "[[semidoped-2026-06-24-daily-update]]", "[[irrationalanalysis-2026-08-01-market-memo-a-tale-of-two-heroes]]", "[[irrationalanalysis-2026-08-09-cbrs-wolf-navitas-hbf]]", "[[semianalysis-2026-08-10-tilert-inferencex]]", "[[semidoped-2026-08-13-daily-update]]", "[[semidoped-2026-08-17-daily-update]]", "[[irrationalanalysis-2026-09-21-emergency-coherent-cerebras-roast]]"]
 created: 2024-10-01
-updated: 2026-12-01
+updated: 2026-12-04
 ticker: CBRS
 current_stance: neutral
 conviction: medium
-last_review: 2026-12-01
+last_review: 2026-12-04
 ---
 ## Call log
 | date | publication | stance | px@call | thesis |
@@ -92,3 +92,10 @@ semidoped's NEUTRAL at $185 IPO is now tracking wrong — stock at $226.72 (+22.
 | 2026-12-01 | [[irrationalanalysis]] | NEUTRAL | 94.24 | CS-4 'looks a lot better', Culper short 'half wrong'; wait ~6mo for yield->hardware GM. Declined to short at $160 to keep activist campaign 'honorable'. |
 
 **Outcome tracking (2026-12-01):** IA holds **NEUTRAL @ 94.24** — still the engineering-driven wait-and-see (GM inflection the tell). Notably declined a 2000-sh short at ~$160 (would have covered ~$100 = ~$120K foregone) to keep his joke activist campaign clean. current_stance neutral.
+
+## 2026-12-04 run update
+| date | publication | stance | px@call | thesis |
+|------|-------------|--------|---------|--------|
+| 2026-12-01 | [[semidoped]] | NEUTRAL | 122.29 | Joins Nvidia's inference stack as the decode tier — GB300 NVL72 (prefill) + Cerebras CS-3 wafer-scale (decode) + Dynamo; 2027 roadmap adds CS-4/CS-5, eyeing NVLink Fusion/MGX. Vik: validation, but "the WSE still isn't the right answer." |
+
+**Outcome tracking (2026-12-04):** SD **NEUTRAL @ $122.29** — Nvidia-Dynamo decode validation is a real commercial datapoint, but the host (like IA's Nov-30 neutral, "wait ~6mo for GM") stays structurally skeptical of wafer-scale. CBRS has bounced off its $81.71 3-mo low to $122.29. current_stance neutral. See [[cbrs-yield-short-vs-inference-tam]].

@@ -42,3 +42,6 @@ has worked; SD's long opens near the Black-November low).
 
 ## 2026-12-01 update
 **IA reiterates the COHR SHORT (Nov-30) @ $223.79** as the hedge offsetting his AAOI long — thesis now geographic: Coherent is **5x-ing transceiver capacity in mainland China** while AAOI builds in Texas/USA, the wrong side of a decoupling. SD's 5-yr ~$20B PhotonLink supply deal remains the standing bull rebuttal; unresolved.
+
+## 2026-12-04 — RESOLVED in Semi Doped's favor
+Semi Doped's **Nov-5 LONG [[COHR]] ($169.76) → $260.64 = +53.5% WIN ✓**. The 5-yr ~$20B PhotonLink supply deal + the $2B buyback (Nov-20) re-rated Coherent ~+53%, while Irrational's UHP-laser-socket SHORT (reaffirmed through the fall, last ~$223.79 on Nov-30) sat on the wrong side of the move. The engineering critique (UHP laser fails the <1MHz effective-linewidth spec) did not translate into stock direction over this window — the commercial deal + capital return dominated. Query effectively settled: SD right on the trade.
