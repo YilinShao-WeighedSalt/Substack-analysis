@@ -4,15 +4,17 @@ title: "Irrational Analysis"
 tags: []
 related: []
 created: 2024-01-06
-updated: 2026-12-04
+updated: 2026-12-07
 handle: irrationalanalysis
 calls_logged: 668
-hit_rate: "39/80 (49%), ~20 open"
+hit_rate: "39/81 (48%), ~19 open"
 ---
 ## Profile
 Irrational Analysis is a technically-driven semiconductor and datacenter-infrastructure publication written from a practitioner's engineering perspective. Coverage spans AI compute, memory, optical interconnects, custom silicon, and power semis, with a strong emphasis on chip architecture, process node dynamics, and supply-chain signal-reading. The author writes with high conviction and a willingness to publicly revise wrong calls, mixing bottom-up technical diligence with opportunistic macro overlays.
 
 ## Coverage
+
+**hit_rate note (2026-12-07): 39/80 → 39/81 (48%), ~19 open — the Nov-6 Avicena CRDO long resolves a LOSS; no new post.** **LONG [[CRDO]] ($112.33) → $102.25 = −9.0% ✗** (crossed 30d; the µVCSEL-beats-µLED reaffirmation gave back as CRDO drifted with the SerDes/optics complex). No new IA post this run — last is still the Dec-2 "Marvell & Credo" earnings teardown (ingested last run); the author remains de-levered. The Dec-2 book (**SHORT [[MRVL]] $153.92 / LONG [[CRDO]] $113.02**) crosses 30d ~Jan-1; the Nov-30 ±$500K long/short book (10 directional) crosses ~Dec-30 (next runs). calls_logged unchanged (668).
 
 **hit_rate note (2026-12-04): 38/78 → 39/80 (49%) — the Nov-3 "Marvellous" batch resolves 1W/1L.** **SHORT [[MRVL]] ($171.97) → $153.92 = short +10.5% WIN ✓** (the Lumentum-value-destruction hedge paid as MRVL kept sliding), **LONG [[LITE]] ($680.16) → $587.32 = −13.6% LOSS ✗** (the hold-for-LTCG / kill-the-deal leg stayed pinned to the sliding Marvell stock). The Nov-6 Avicena LONG [[CRDO]] ($112.33) is 28d — crosses ~Dec-6 (next run); CRDO flat since ($113.02). The Nov-30 ±$500K book (10 directional) is 4d old, open. **This run: 1 post — "[Earnings Roundup] Marvell and Credo 4QCY26" (Dec-2)** — a live, profane teardown IA credits with "single-handedly breaking the small rally in semis." He **re-shorted ~$800K to market-neutral**. Calls: **SHORT [[MRVL]] $153.92** (the S-4's $263.1B-by-FY2038 combined-co math = a bubble tell; Ara DSP "garbage"; spin out Cloudlight or bleed share to Broadcom/Credo/Coherent; the one real synergy = OCS link-retraining DSP co-design) + **LONG [[CRDO]] $113.02** ("very bullish Credo DSP vs Marvell Ara garbage"; FQ2 rev doubled to $540.2M; risks = xAI concentration, soft GM, unproven 1.6T AEC at 5m, "revolting" MMF cost on the 50m ALC). [[ALAB]] "caught strays" (killed AH, no position). +2 calls (666 → 668). Both opened at spot. (→ [[marvell-lumentum-deal]], [[silicon-photonics-interconnects]], [[serdes-high-speed-connectivity]].)
 

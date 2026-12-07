@@ -69,3 +69,6 @@ No px@call values are recorded across any entry, so quantitative P&L tracking is
 | 2026-12-01 | [[irrationalanalysis]] | LONG | 40.90 | US/Texas transceiver capacity vs Coherent 5x-ing in China; 1.6x present price/book; hated dilutive mgmt = asymmetric. |
 
 **Outcome tracking (2026-12-01):** IA re-adds **LONG @ 40.90** (one of his 3 core long-book names with SMTC/AEHR). Honest track record: his Oct-24 AAOI long resolved **−42.7% ✗** into Black November — this is a re-entry at ~a third of that base. current_stance long.
+
+## Resolution 2026-12-07
+- **[[semidoped]] Nov-6 (Black November) LONG ($46.89) → $39.25 = −16.3% LOSS ✗** (crossed 30d). The "1.6T $1-1.5B deal / US transceiver capacity" entry gave back; AAOI stayed weak (3-mo low $32.93, far off the $130 high) on optics-complex de-rating. IA's competing AAOI long (Nov-30 $40.90) is the fresher read, still open.

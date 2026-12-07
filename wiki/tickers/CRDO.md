@@ -66,3 +66,6 @@ No px@call values are recorded across any entry, so direct price-based PnL attri
 | 2026-12-02 | [[irrationalanalysis]] | LONG | 113.02 | Earnings roundup: "very bullish Credo DSP as is vs Marvell Ara garbage"; FQ2 rev doubled to $540.2M; Marvell's self-immolation only helps Credo. Risks flagged: xAI concentration, soft GM outlook, 1.6T AEC at 5m unproven, "revolting" multi-mode-fiber cost on the 50m ALC. |
 
 **Outcome tracking (2026-12-04):** IA reaffirms **LONG @ $113.02**. The Nov-6 Avicena LONG ($112.33) is 28d old — crosses 30d ~Dec-6 (next run); CRDO essentially flat since ($113.02, +0.6%). Falsifier IA itself names: ALC margins depend on MMF cost it can't price, and the GM outlook that sent shares down AH. current_stance long.
+
+## Resolution 2026-12-07
+- **[[irrationalanalysis]] Nov-6 Avicena deep-dive LONG ($112.33) → $102.25 = −9.0% LOSS ✗** (crossed 30d). The µVCSEL-beats-µLED reaffirmation gave back as CRDO drifted with the SerDes/optics complex; IA's fresher Dec-2 CRDO LONG ($113.02, "very bullish Credo DSP vs Marvell Ara garbage") is still open (crosses ~Jan-1). Risks IA itself flagged: xAI concentration, soft GM, unproven 1.6T AEC at 5m.

@@ -4,15 +4,20 @@ title: "SemiAnalysis"
 tags: []
 related: []
 created: 2024-01-03
-updated: 2026-12-04
+updated: 2026-12-07
 handle: semianalysis
-calls_logged: 257
-hit_rate: "15/40 (38%), ~11 open"
+calls_logged: 258
+hit_rate: "16/41 (39%), ~11 open"
 ---
 ## Profile
 SemiAnalysis, founded and led by Dylan Patel, is the dominant institutional-grade research publication at the intersection of semiconductor physics and capital markets, with roughly 50,000 subscribers and influence reaching investors, hyperscalers, and policymakers worldwide. The publication's edge is extraordinary supply-chain granularity — tracking fab capacity builds via satellite imagery, mapping component BoMs rack-by-rack, and modeling CoWoS/HBM wafer allocations by customer — at a depth that precedes and often shapes Wall Street consensus. Coverage spans the full stack from process node yields and advanced packaging constraints through datacenter CapEx cycles, hyperscaler custom silicon roadmaps, and foundry competitive dynamics.
 
 ## Coverage
+
+**hit_rate note (2026-12-07): 15/40 → 16/41 (39%), ~11 open — the Nov-5 GOOGL LONG resolves a WIN.** **[[GOOGL]] "TPU Strikes the King" LONG ($282.57) → $285.39 = +1.0% ✓** (crossed 30d; the TPUv7-Ironwood perf-per-$ thesis held thinly through the Nov drawdown). The **Nov-12 structural SHORT [[NVDA]] ($173.73) crosses ~Dec-12 (next run) and is tracking hard** (NVDA $138.81, short ~+20%). **This run: 2 new posts, 1 call-bearing.** The marquee **"The Everything Store Now Sells Annapurna Silicon"** (Dec-4) → new **LONG [[AMZN]] $254.52** (Trainium3 proven best perf/$ ex-Vera-Rubin on InferenceX; Trn3SR HBM-free SRAM decode; Trainium4 10× FP4; Annapurna's separate P&L = the merchant-sales setup; Graviton5 EDA optionality) — bearish read-through [[CBRS]] (Amazon in-sources decode, drops Cerebras), component win [[ALAB]]. The 2nd post, **"No Red Flags: Jensen Is Back, But Things Have Changed"** (Dec-4) is a **geopolitics/export-controls deep-dive, no priced call** (predictions paywalled) — reinforces the structural-bear NVDA framing + the MATCH overhang on ASML. Opened at spot. calls_logged 257→258. New concept knowledge: Trainium3SR-SRAM-decode + Annapurna-merchant-P&L + Trainium4-10×-FP4 + Opus-designs-chips to [[custom-silicon-asic]]; GPUs-Without-Borders + RASA/MATCH-into-NDAA + Xtacking-IP-control + China-3-vector-response to [[geopolitics-export-controls]]; 9×-reticle-EMIB-T to [[advanced-packaging]]. (→ [[custom-silicon-asic]], [[geopolitics-export-controls]], [[ai-accelerator-competition]], [[nvidia-gpu-platform]].)
+
+- **The Everything Store Now Sells Annapurna Silicon (2026-12-04, "only_paid" flag, full body served).** re:Invent 2026 hardware teardown + AMZN validation. Trainium3 on InferenceX beats GB300 on perf/$; the Dec-2025 reorg gave Annapurna a distinct P&L under DeSantis→Jassy, the merchant-sales setup (Jassy: external Trainium3 "next year"). Trn3SR = SRAM decode chip (4GB/chip, N5 MCM, no HBM/CoWoS, 2,200 tok/s/user on 1.1T Ergo); prefill/decode split with a per-sled DDR5 pool (push KVCache over EFA). Amazon drops Cerebras for in-house decode. Trainium4 10× FP4 (Opus found 30% better PPA), 2H-2027. Graviton5 X9gdz targets EDA. → **LONG [[AMZN]] $254.52**, bearish [[CBRS]], component [[ALAB]]. (→ [[custom-silicon-asic]], [[ai-accelerator-competition]], [[advanced-packaging]].)
+- **No Red Flags: Jensen Is Back, But Things Have Changed (2026-12-04, "only_paid" flag, free body full / predictions paywalled) — thematic, no priced ticker.** GPUs Without Borders (China reports 75× Taiwan's admitted shipments; >1.5 GW restricted chips in China; $12.58B AI-cloud business delayed); BIS IFR explained; RASA + MATCH heading into the NDAA; China's 3-vector response (YMTC/Xtacking IP control, rare-earths, OSS-kernel dependence). Reinforces structural **SHORT [[NVDA]]** framing + MATCH overhang on **[[ASML]]**. → [[geopolitics-export-controls]], [[nand-flash-storage]], [[nvidia-gpu-platform]].
 
 **hit_rate note (2026-12-04): holds 15/40 (38%), ~11 open — no new post in window, no 30d crossing.** Latest post is still the Nov-30 "Cybersecurity Monday" (thematic, ingested last run); Nov-27 Trainium3 ingested. The **Nov-5 GOOGL LONG ($282.57)** crosses 30d ~Dec-5 (next run; GOOGL now $291.63, ~+3% in its favor); the **Nov-12 structural SHORT [[NVDA]] ($173.73)** crosses ~Dec-12 and is tracking hard (NVDA $151.72, short ~+12.6%). SA's standing InferenceX work is the data engine under Semi Doped's Dec-3 Google call (**TPU7x $0.013 vs GB300 $0.030 per M tokens**). calls_logged unchanged (257).
 

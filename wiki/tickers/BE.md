@@ -89,3 +89,6 @@ No entry prices were recorded at any call date (all px@call = n/a), so precise m
 
 ## 2026-11-16 run update
 **Resolution (30d):** SD Oct-15 LONG ($236.30, AEP+Bloom 20-yr 702MW Google fuel-cell PPA — largest on record) → $191.99 = **−18.8% LOSS ✗** (worst of this run's resolutions; the record power deal did not hold the stock through Black November). BTM fuel-cell demand thesis intact (NTT 900MW deal logged Nov-6); entry at the Oct peak drove the loss.
+
+## Resolution 2026-12-07
+- **[[semidoped]] Nov-6 (Black November) LONG ($167.52) → $215.51 = +28.6% WIN ✓** (crossed 30d). The NTT 900MW Bloom / behind-the-meter fuel-cell thesis was the best resolution of the Nov-6 batch — BE re-rated hard on datacenter BTM-power demand even as the broad AI tape wobbled.

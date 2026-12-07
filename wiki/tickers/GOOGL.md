@@ -97,3 +97,6 @@ No px@call values are recorded in this log, precluding quantitative P&L assessme
 | 2026-12-03 | [[semidoped]] | LONG | 291.63 | TPU7x undercuts GB300 2.3× on cost/token ($0.013 vs $0.030, SemiAnalysis InferenceX); Meta near a 5-yr ~375MW Crux AI lease (tens of $B) + a similar Google Cloud deal — external-TPU demand inflecting. |
 
 **Outcome tracking (2026-12-04):** SD reaffirms **LONG @ $291.63**. Caveat SD prints: the $1.03 vs $2.31/chip-hr figures are hyperscaler OWNERSHIP costs, not rental, so the cost edge may not transfer to renters. Backs SA's standing TPU bull (Nov-5 GOOGL long crosses 30d next run). current_stance long.
+
+## Resolution 2026-12-07
+- **[[semianalysis]] Nov-5 "TPU Strikes the King" LONG ($282.57) → $285.39 = +1.0% WIN ✓** (crossed 30d). The TPUv7-Ironwood perf-per-$ thesis held, if thinly; GOOGL round-tripped most of the Nov drawdown and recovered. SA's standing GOOGL long-side read (externalization + AgentX wins) intact. Reinforced by SD's Dec-3 TPU7x-token-cost LONG (Meta ~375MW lease). (→ [[semianalysis-2026-11-05-tpu-strikes-the-king]])

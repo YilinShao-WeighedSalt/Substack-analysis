@@ -2,7 +2,7 @@
 type: overview
 title: "Wiki Index"
 created: 2026-06-17
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 # Wiki Index
@@ -235,6 +235,9 @@ updated: 2026-12-04
 - [[semidoped]] — Semi Doped
 
 ## Sources
+- [[semianalysis-2026-12-04-the-everything-store-now-sells-annapurna]] — SA re:Invent teardown: Trainium3 beats GB300 on perf/$, Trn3SR HBM-free SRAM decode (4GB/chip), Trainium4 10× FP4, Annapurna separate-P&L merchant push, Graviton5 EDA → LONG AMZN (bearish CBRS, component ALAB)
+- [[semianalysis-2026-12-04-no-red-flags-jensen-is-back]] — SA geopolitics deep-dive (no priced call): GPUs Without Borders (China 75× Taiwan's shipments), RASA + MATCH into the NDAA, YMTC/Xtacking IP control, China 3-vector response → reinforces structural SHORT NVDA + MATCH overhang ASML
+- [[semidoped-2026-12-04-daily-update-december-4th-2026]] — SD: Jensen grilled 3 hrs + 3 export bills onto NDAA (NEUT NVDA/ASML); Intel 9×-reticle EMIB-T package "nobody else can" / 40× next (LONG INTC); OpenAI rev flat ~$50B; MiniMax 2.74T on Ascend; SEMI +45% 3rd-record quarter
 - [[irrationalanalysis-2026-12-02-earnings-roundup-marvell-and-credo]] — IA live earnings teardown: re-shorts ~$800K to market-neutral; SHORT MRVL (FY2038 $263B merger math a bubble tell, spin out Cloudlight), LONG CRDO (DSP beats Ara "garbage", rev doubled $540M); ALAB caught strays
 - [[semidoped-2026-12-01-daily-update-december-1st-2026]] — SD: Huang under oath + Trump floats Nvidia stake (NEUT NVDA); WSTS $1.8T chip market (+127%); Nvidia-Cerebras Dynamo inference deal (NEUT CBRS); Anthropic "galactic" lattice attack (no cipher broken)
 - [[semidoped-2026-12-02-daily-update-december-2nd-2026]] — SD: Huang concedes chips reached China + DOJ subpoena (NEUT NVDA); Amazon Trainium3SR HBM-free decode chip (LONG AMZN); Marvell raises FY28>$22B but −6% AH (NEUT MRVL); Micron tighter '27&'28 (LONG MU)

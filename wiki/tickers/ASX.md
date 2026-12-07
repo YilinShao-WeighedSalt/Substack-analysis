@@ -38,3 +38,6 @@ No entry price was recorded at the time of the call, so return attribution is no
 
 ## Update 2026-11-28
 - New [[semidoped]] call logged (see call log); opened at spot (px@call = current close, 0% P&L). current_stance -> long.
+
+## Resolution 2026-12-07
+- **[[semidoped]] Nov-6 (Black November) LONG ($29.72) → $34.17 = +15.0% WIN ✓** (crossed 30d). The "$3.7B packaging + SPIL CoWoS, no cancellations" thesis paid as the packaging cycle stayed tight through the Nov drawdown; ASE doubling 2027 leading-edge packaging to ~$8B. One of the standout Black-November-entry wins.

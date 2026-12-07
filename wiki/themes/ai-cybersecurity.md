@@ -24,3 +24,9 @@ Key vocabulary:
 
 ## Investment read
 Thematic, no priced ticker yet. Beneficiaries: the frontier labs' incremental cyber ARR (Anthropic/OpenAI). Risk flag: neocloud security posture ([[CRWV]]/[[NBIS]] and the long tail). Sits in tension with IA's same-week **training-oversupply** bear ([[ai-infrastructure-capex]]) — SA sees a fresh demand leg, IA sees unproductive compute.
+
+## Update 2026-12-07 — the RSA / quantum / AI-factoring backdrop (Semi Doped TIL)
+Semi Doped's Dec-6 TIL "Why The Sky Isn't Falling. Yet?" (educational, no priced call) gives the plain-language backstory behind the "RSA-break rumor" from SA's Cybersecurity Monday:
+- **RSA** (Rivest–Shamir–Adleman, 1977) secures data by publishing the product of two secret primes; security rests on factoring being hard. RSA-129 (129 digits) took ~17 years + 600 volunteers (1994) to crack ("the magic words are squeamish ossifrage").
+- **Two threats converging:** (1) **Quantum** — Shor's algorithm (1994) factors efficiently on a fault-tolerant quantum computer; qubit estimates for RSA-2048 keep falling (20M in 2019 → ~22,593 "cat" qubits, Alice & Bob 2026); NIST finalized post-quantum standards in 2024. (2) **AI + GPUs** — Aug-2026, Cognition's Devin ported CADO-NFS to GPUs and factored **RSA-260** (~4,900 GPU-days, ~$400k, "good old performance engineering," no new algorithm); 16 days later an Anthropic engineer factored **RSA-896** on up to 2,048 GPUs.
+- **Scale check:** neither threatens RSA-2048 (~1B× harder than RSA-1024); but **RSA-1024 ~$30M for a hyperscaler/frontier lab** — "the cost of computation is never a permanent number." Reinforces the [[ai-cybersecurity]] thesis (AI labs sell the vaccine for the disease they create).
