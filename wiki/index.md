@@ -2,7 +2,7 @@
 type: overview
 title: "Wiki Index"
 created: 2026-06-17
-updated: 2026-12-07
+updated: 2026-12-10
 ---
 
 # Wiki Index
@@ -235,6 +235,9 @@ updated: 2026-12-07
 - [[semidoped]] — Semi Doped
 
 ## Sources
+- [[semidoped-2026-12-09-daily-update-december-9th-2026]] — SD: FY2027 NDAA carries all 3 chip bills (MATCH now reaches packaging tools, servicing=license) → near-certain law; Megaspeed superseding indictment ties a Chinese defense supplier as NVDA's 10-Q stays unfiled (NEUT NVDA/ASML/MU/INTC/AMD); NAND spot −20%/wk "we might have peaked"; Synopsys record FQ4 (LONG SNPS); ASE +57%/rev +61.6% (LONG ASX); OpenAI Jalapeño 2nd-gen tapeout (LONG AVGO)
+- [[semidoped-2026-12-08-daily-update-december-8th-2026]] — SD: Nvidia weighs a 2nd 10-Q miss + Teter transcript (NEUT NVDA); Nov-19 rule closes China's offshore-compute workarounds (~300MW needs a license) + TSMC/Samsung pause China auto chips; CoreWeave +$3B Jane Street at a 25% premium, demand 10x '27 capacity (LONG CRWV); Dutch fight MATCH in DC (NEUT ASML); Bernstein downgrades Micron (NEUT MU)
+- [[semidoped-2026-12-07-daily-update-december-7th-2026]] — SD: Nvidia files 10-Q late + flags material weaknesses, Taiex −5% (NEUT NVDA); TSMC breaks ground on Fab 5, "out of wafers," Nomura 2nd '27 hike (LONG TSM); neocloud capex cut 40% ($1.27T→$754.8B); Samsung raises DRAM +20% 4th straight + nears $15B Modexus cooling buy (LONG 005930)
 - [[semianalysis-2026-12-04-the-everything-store-now-sells-annapurna]] — SA re:Invent teardown: Trainium3 beats GB300 on perf/$, Trn3SR HBM-free SRAM decode (4GB/chip), Trainium4 10× FP4, Annapurna separate-P&L merchant push, Graviton5 EDA → LONG AMZN (bearish CBRS, component ALAB)
 - [[semianalysis-2026-12-04-no-red-flags-jensen-is-back]] — SA geopolitics deep-dive (no priced call): GPUs Without Borders (China 75× Taiwan's shipments), RASA + MATCH into the NDAA, YMTC/Xtacking IP control, China 3-vector response → reinforces structural SHORT NVDA + MATCH overhang ASML
 - [[semidoped-2026-12-04-daily-update-december-4th-2026]] — SD: Jensen grilled 3 hrs + 3 export bills onto NDAA (NEUT NVDA/ASML); Intel 9×-reticle EMIB-T package "nobody else can" / 40× next (LONG INTC); OpenAI rev flat ~$50B; MiniMax 2.74T on Ascend; SEMI +45% 3rd-record quarter

@@ -2,13 +2,13 @@
 type: ticker
 title: "SNPS — Synopsys"
 tags: []
-related: ["[[semidoped-2026-10-01-daily-update-october-1st-2026]]", "[[semidoped-2026-09-28-daily-update-september-28th-2026]]", "[[irrationalanalysis-2025-05-17-smh-favorite-names-q2-2025]]", "[[irrationalanalysis-2025-05-22-nvlink-fusion-jensen-murders-ualink]]", "[[irrationalanalysis-2025-09-10-masas-rocket-merry-go-round]]", "[[irrationalanalysis-2025-09-13-synopsys-is-probably-buy]]", "[[irrationalanalysis-2025-09-28-smh-favorite-names-q3-2025]]", "[[semianalysis-2026-05-12-eda-primer-rtl-silicon]]", "[[semianalysis-2026-05-21-eda-market-cadence-synopsys-siemens]]", "[[semidoped-2026-05-29-huawei-tau-scaling-euv-killer-real]]", "[[semidoped-2026-08-27-daily-update]]", "[[semidoped-2026-09-11-daily]]", "[[semidoped-2026-09-24-daily-update-september-24th]]"]
+related: ["[[semidoped-2026-12-09-daily-update-december-9th-2026]]", "[[semidoped-2026-10-01-daily-update-october-1st-2026]]", "[[semidoped-2026-09-28-daily-update-september-28th-2026]]", "[[irrationalanalysis-2025-05-17-smh-favorite-names-q2-2025]]", "[[irrationalanalysis-2025-05-22-nvlink-fusion-jensen-murders-ualink]]", "[[irrationalanalysis-2025-09-10-masas-rocket-merry-go-round]]", "[[irrationalanalysis-2025-09-13-synopsys-is-probably-buy]]", "[[irrationalanalysis-2025-09-28-smh-favorite-names-q3-2025]]", "[[semianalysis-2026-05-12-eda-primer-rtl-silicon]]", "[[semianalysis-2026-05-21-eda-market-cadence-synopsys-siemens]]", "[[semidoped-2026-05-29-huawei-tau-scaling-euv-killer-real]]", "[[semidoped-2026-08-27-daily-update]]", "[[semidoped-2026-09-11-daily]]", "[[semidoped-2026-09-24-daily-update-september-24th]]"]
 created: 2025-05-17
-updated: 2026-10-02
+updated: 2026-12-10
 ticker: SNPS
 current_stance: long
 conviction: medium
-last_review: 2026-11-01
+last_review: 2026-12-10
 ---
 ## Call log
 | date | publication | stance | px@call | thesis |
@@ -47,3 +47,11 @@ No px@call values are recorded across the log, so price-based verification is no
 | 2026-11-19 | [[semidoped]] | LONG | 426.99 | OpenAI+Synopsys agentic EDA: OpenAI's RTL rewrites (AMD GPU, +14% PPA) were all verified with Synopsys tools, and OpenAI is training a Synopsys model to drive EDA software 'like an expert designer' — a new demand vector for the EDA incumbents. |
 
 **Outcome tracking (2026-11-25):** New **SD LONG** @ 426.99 — agentic/AI-driven EDA as a structural tailwind (chip-design demand compounding on itself). Opened at spot. Falsifier: in-house/open EDA models bypassing Synopsys, or the PPA gains proving block-specific ('up to' doing work). current_stance long.
+
+
+## 2026-12-10 run update
+| date | publication | stance | px@call | thesis |
+|------|-------------|--------|---------|--------|
+| 2026-12-10 | [[semidoped]] | LONG | 419.81 | Record FQ4 revenue $2.61B and a record ~$14B backlog; the agentic/AI-EDA demand engine intact as chip-design volume compounds. |
+
+**Outcome tracking (2026-12-10):** New **SD LONG** @ 419.81 — opened at spot (px@call = current close, 0% P&L on entry). current_stance long. Added [[semidoped-2026-12-09-daily-update-december-9th-2026]].

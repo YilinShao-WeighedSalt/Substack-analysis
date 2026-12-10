@@ -2,13 +2,13 @@
 type: ticker
 title: "ASX — ASE Technology"
 tags: []
-related: ["[[semidoped-2026-11-16-daily-update-november-16th-2026]]", "[[semidoped-2026-11-06-daily-update-november-6th-2026]]", "[[citrini-2024-07-08-inference-on-device]]", "[[semidoped-2026-11-27-daily-update-november-27th-2026]]"]
+related: ["[[semidoped-2026-12-09-daily-update-december-9th-2026]]", "[[semidoped-2026-11-16-daily-update-november-16th-2026]]", "[[semidoped-2026-11-06-daily-update-november-6th-2026]]", "[[citrini-2024-07-08-inference-on-device]]", "[[semidoped-2026-11-27-daily-update-november-27th-2026]]"]
 created: 2024-07-08
-updated: 2026-11-28
+updated: 2026-12-10
 ticker: ASX
 current_stance: long
 conviction: medium
-last_review: 2026-11-28
+last_review: 2026-12-10
 ---
 ## Call log
 | date | publication | stance | px@call | thesis |
@@ -41,3 +41,11 @@ No entry price was recorded at the time of the call, so return attribution is no
 
 ## Resolution 2026-12-07
 - **[[semidoped]] Nov-6 (Black November) LONG ($29.72) → $34.17 = +15.0% WIN ✓** (crossed 30d). The "$3.7B packaging + SPIL CoWoS, no cancellations" thesis paid as the packaging cycle stayed tight through the Nov drawdown; ASE doubling 2027 leading-edge packaging to ~$8B. One of the standout Black-November-entry wins.
+
+
+## 2026-12-10 run update
+| date | publication | stance | px@call | thesis |
+|------|-------------|--------|---------|--------|
+| 2026-12-10 | [[semidoped]] | LONG | 32.07 | Taiwanese brokers expect TSMC to outsource more advanced back-end to ASE, lifting ASE back-end capacity ~+57% in 2027; Nov rev +61.6% YoY to NT$95.03B; ASE Test won +NT$115.8B Kaohsiung test capacity. |
+
+**Outcome tracking (2026-12-10):** New **SD LONG** @ 32.07 — opened at spot (px@call = current close, 0% P&L on entry). current_stance long. Added [[semidoped-2026-12-09-daily-update-december-9th-2026]].

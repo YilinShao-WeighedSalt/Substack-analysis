@@ -4,7 +4,7 @@ title: "IFX — Infineon Technologies"
 tags: []
 related: ["[[semidoped-2026-11-10-daily-update-november-10th-2026]]", "[[semidoped-2026-11-03-daily-update-november-3rd-2026]]", "[[semidoped-2026-09-30-daily-update-september-30th-2026]]", "[[semidoped-2026-09-28-daily-update-september-28th-2026]]", "[[semidoped-2026-09-07-daily-update-september-7th]]", "[[irrationalanalysis-2026-05-17-high-voltage-low-competence]]", "[[semidoped-2026-09-22-daily-update]]", "[[semidoped-2026-10-05-daily-update]]"]
 created: 2026-05-17
-updated: 2026-11-28
+updated: 2026-12-10
 ticker: IFX
 current_stance: long
 conviction: medium
@@ -66,3 +66,7 @@ No px@call value was recorded at the time of the call, which prevents any quanti
 
 ## Outcome tracking update 2026-11-28 (resolution)
 - **SD 2026-10-26 LONG (@52.59) -> 42.35 (IFX.DE) = -19.5% LOSS X** - GaN-in-800VDC long bought near the late-Oct top; crossed 30d in the Nov-28 run. Part of the Oct 26-28 batch that resolved **0W/12L** (the late-October top round-tripped through Black November + the Nov drawdown). Entry level, not thesis, decided it.
+
+
+## Resolution 2026-12-10
+- **[[semidoped]] Nov-10 LONG (52.12) → 45.76 = -12.2% LOSS ✗** (crossed 30d). the Nov-10 DC-power-doubling LONG (FY27 ~€20B, DC-power ~€4B, >€10B reservation pipeline) gave back as the EU-listed semis/auto complex de-rated; thesis long-cycle, entry at a local high.

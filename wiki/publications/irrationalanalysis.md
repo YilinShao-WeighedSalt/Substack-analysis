@@ -4,7 +4,7 @@ title: "Irrational Analysis"
 tags: []
 related: []
 created: 2024-01-06
-updated: 2026-12-07
+updated: 2026-12-10
 handle: irrationalanalysis
 calls_logged: 668
 hit_rate: "39/81 (48%), ~19 open"
@@ -13,6 +13,8 @@ hit_rate: "39/81 (48%), ~19 open"
 Irrational Analysis is a technically-driven semiconductor and datacenter-infrastructure publication written from a practitioner's engineering perspective. Coverage spans AI compute, memory, optical interconnects, custom silicon, and power semis, with a strong emphasis on chip architecture, process node dynamics, and supply-chain signal-reading. The author writes with high conviction and a willingness to publicly revise wrong calls, mixing bottom-up technical diligence with opportunistic macro overlays.
 
 ## Coverage
+
+**hit_rate note (2026-12-10): holds 39/81 (48%), ~19 open — no new post in window; no 30d crossing.** Last post is still the Dec-2 "Marvell & Credo" earnings teardown (ingested Dec-4); the author remains de-levered. The Dec-2 book (**SHORT [[MRVL]] $153.92 / LONG [[CRDO]] $113.02**) crosses 30d ~Jan-1; the Nov-30 ±$500K long/short book (10 directional) crosses ~Dec-30 (next runs). calls_logged unchanged (668). Cross-read for this week's SD run: IA's Dec-2 **SHORT MRVL** and its running **MU** long/neutral debate sit alongside SD's new commodity-memory-peak turn (SD flipped MU LONG→NEUTRAL) and SD's AVGO LONG (Jalapeño) — IA has consistently been the more AVGO-bullish / MRVL-bearish voice.
 
 **hit_rate note (2026-12-07): 39/80 → 39/81 (48%), ~19 open — the Nov-6 Avicena CRDO long resolves a LOSS; no new post.** **LONG [[CRDO]] ($112.33) → $102.25 = −9.0% ✗** (crossed 30d; the µVCSEL-beats-µLED reaffirmation gave back as CRDO drifted with the SerDes/optics complex). No new IA post this run — last is still the Dec-2 "Marvell & Credo" earnings teardown (ingested last run); the author remains de-levered. The Dec-2 book (**SHORT [[MRVL]] $153.92 / LONG [[CRDO]] $113.02**) crosses 30d ~Jan-1; the Nov-30 ±$500K long/short book (10 directional) crosses ~Dec-30 (next runs). calls_logged unchanged (668).
 

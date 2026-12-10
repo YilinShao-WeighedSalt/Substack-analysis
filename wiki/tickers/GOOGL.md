@@ -4,7 +4,7 @@ title: "GOOGL — Alphabet"
 tags: []
 related: ["[[semidoped-2026-11-17-google-built-two-new-tpus-8i-max-8tx]]", "[[semidoped-2026-11-10-daily-update-november-10th-2026]]", "[[semianalysis-2026-11-05-tpu-strikes-the-king]]", "[[semidoped-2026-10-01-daily-update-october-1st-2026]]", "[[irrationalanalysis-2026-09-06-hot-chips-2026-irrational-recap]]", "[[semianalysis-2026-09-07-tpu-inferencex-full-steam]]", "[[semianalysis-2024-03-13-ai-datacenter-energy-race]]", "[[semianalysis-2024-05-07-openai-doomed-et-tu-microsoft]]", "[[citrini-2024-06-03-annual-review-ai-highlights]]", "[[semianalysis-2024-09-04-multi-datacenter-openai-google]]", "[[semianalysis-2024-12-11-scaling-laws-o1-pro-reasoning-failures]]", "[[semianalysis-2025-01-15-ai-diffusion-export-controls]]", "[[semianalysis-2025-01-31-deepseek-cost-training-closed-model-margins]]", "[[semianalysis-2025-07-03-deepseek-debrief-128-days]]", "[[semianalysis-2025-08-13-gpt5-ad-monetization-superapp]]", "[[semianalysis-2025-09-03-amazons-ai-resurgence-aws-anthropic]]", "[[semianalysis-2025-09-10-rubin-cpx-specialized-accelerator-rack]]", "[[semianalysis-2025-11-06-clustermax-gpu-cloud-rating]]", "[[citrini-2025-11-27-carving-up-the-tpu]]", "[[semianalysis-2025-11-28-tpuv7-google-challenges-nvidia]]", "[[globalsemiresearch-2026-04-16-marvell-next-chip-giant]]", "[[semianalysis-2026-05-27-anthropic-bedrock-drive-aws-margins-higher]]", "[[semianalysis-2026-08-07-gemini-cooked-gcp-cooking]]", "[[semidoped-2026-09-03-daily-update-september-3rd]]", "[[semidoped-2026-09-04-daily-update-september-4th]]", "[[semianalysis-2026-09-23-clustermax-30-the-industry-standard]]", "[[semidoped-2026-10-06-daily-update]]"]
 created: 2024-03-13
-updated: 2026-12-04
+updated: 2026-12-10
 ticker: GOOGL
 current_stance: long
 conviction: medium
@@ -100,3 +100,7 @@ No px@call values are recorded in this log, precluding quantitative P&L assessme
 
 ## Resolution 2026-12-07
 - **[[semianalysis]] Nov-5 "TPU Strikes the King" LONG ($282.57) → $285.39 = +1.0% WIN ✓** (crossed 30d). The TPUv7-Ironwood perf-per-$ thesis held, if thinly; GOOGL round-tripped most of the Nov drawdown and recovered. SA's standing GOOGL long-side read (externalization + AgentX wins) intact. Reinforced by SD's Dec-3 TPU7x-token-cost LONG (Meta ~375MW lease). (→ [[semianalysis-2026-11-05-tpu-strikes-the-king]])
+
+
+## Resolution 2026-12-10
+- **[[semidoped]] Nov-10 LONG (293.45) → 284.55 = -3.0% LOSS ✗** (crossed 30d). the Nov-10 four-Gen-8-TPU-SKUs LONG gave back thinly in the broad AI de-rating; the TPU franchise read is intact (Meta lease, TPU7x cost edge) but the entry didn't clear 30d green.

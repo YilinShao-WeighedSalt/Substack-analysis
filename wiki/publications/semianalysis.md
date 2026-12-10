@@ -4,7 +4,7 @@ title: "SemiAnalysis"
 tags: []
 related: []
 created: 2024-01-03
-updated: 2026-12-07
+updated: 2026-12-10
 handle: semianalysis
 calls_logged: 258
 hit_rate: "16/41 (39%), ~11 open"
@@ -13,6 +13,8 @@ hit_rate: "16/41 (39%), ~11 open"
 SemiAnalysis, founded and led by Dylan Patel, is the dominant institutional-grade research publication at the intersection of semiconductor physics and capital markets, with roughly 50,000 subscribers and influence reaching investors, hyperscalers, and policymakers worldwide. The publication's edge is extraordinary supply-chain granularity — tracking fab capacity builds via satellite imagery, mapping component BoMs rack-by-rack, and modeling CoWoS/HBM wafer allocations by customer — at a depth that precedes and often shapes Wall Street consensus. Coverage spans the full stack from process node yields and advanced packaging constraints through datacenter CapEx cycles, hyperscaler custom silicon roadmaps, and foundry competitive dynamics.
 
 ## Coverage
+
+**hit_rate note (2026-12-10): holds 16/41 (39%), ~11 open — no new post in window; no 30d crossing.** Latest post is still the Dec-4 "Annapurna Silicon" / "No Red Flags" pair (ingested Dec-7). The **Nov-12 structural SHORT [[NVDA]] ($173.73) crosses 30d ~Dec-12 (next run) and is tracking hard** — NVDA fell to **$129.86** (3-mo low) on the twice-missed 10-Q + the Megaspeed superseding indictment; the short sits **~+25%** in its favor, the governance/export bear playing out almost exactly as SA framed it. SA's reporting is the data engine under SD's run this week (the "B300/GB300 contract prices eased 10% in November" print SD cites, and the ~300 MW-of-Chinese-neocloud-needs-a-license count under the Nov-19 rule). calls_logged unchanged (258).
 
 **hit_rate note (2026-12-07): 15/40 → 16/41 (39%), ~11 open — the Nov-5 GOOGL LONG resolves a WIN.** **[[GOOGL]] "TPU Strikes the King" LONG ($282.57) → $285.39 = +1.0% ✓** (crossed 30d; the TPUv7-Ironwood perf-per-$ thesis held thinly through the Nov drawdown). The **Nov-12 structural SHORT [[NVDA]] ($173.73) crosses ~Dec-12 (next run) and is tracking hard** (NVDA $138.81, short ~+20%). **This run: 2 new posts, 1 call-bearing.** The marquee **"The Everything Store Now Sells Annapurna Silicon"** (Dec-4) → new **LONG [[AMZN]] $254.52** (Trainium3 proven best perf/$ ex-Vera-Rubin on InferenceX; Trn3SR HBM-free SRAM decode; Trainium4 10× FP4; Annapurna's separate P&L = the merchant-sales setup; Graviton5 EDA optionality) — bearish read-through [[CBRS]] (Amazon in-sources decode, drops Cerebras), component win [[ALAB]]. The 2nd post, **"No Red Flags: Jensen Is Back, But Things Have Changed"** (Dec-4) is a **geopolitics/export-controls deep-dive, no priced call** (predictions paywalled) — reinforces the structural-bear NVDA framing + the MATCH overhang on ASML. Opened at spot. calls_logged 257→258. New concept knowledge: Trainium3SR-SRAM-decode + Annapurna-merchant-P&L + Trainium4-10×-FP4 + Opus-designs-chips to [[custom-silicon-asic]]; GPUs-Without-Borders + RASA/MATCH-into-NDAA + Xtacking-IP-control + China-3-vector-response to [[geopolitics-export-controls]]; 9×-reticle-EMIB-T to [[advanced-packaging]]. (→ [[custom-silicon-asic]], [[geopolitics-export-controls]], [[ai-accelerator-competition]], [[nvidia-gpu-platform]].)
 
